@@ -1,0 +1,6952 @@
+[
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-210",
+    "name": "Ambalappuzha(Edathua Road)",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.383509,
+    "lon": 76.357872,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-227",
+    "name": "Arookutti bridge",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.8694427,
+    "lon": 76.3213479,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-189",
+    "name": "Charumoodu",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.1748553,
+    "lon": 76.6124068,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-222",
+    "name": "Cherthala court junction",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.6901971,
+    "lon": 76.3432823,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-196",
+    "name": "Choondupalaka junction muttom",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.2513432,
+    "lon": 76.4879771,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-217",
+    "name": "District court alappuzha",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.502623,
+    "lon": 76.3415061,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-208",
+    "name": "Edathua",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.3634802,
+    "lon": 76.4762779,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-200",
+    "name": "Ikya Junction",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.177174,
+    "lon": 76.4849,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-219",
+    "name": "Irumbu Paalam",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.496021,
+    "lon": 76.338934,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-212",
+    "name": "Kaichoondy",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.512952,
+    "lon": 76.3382155,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-213",
+    "name": "Kaithavan, kalarcode",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.4704225,
+    "lon": 76.3443066,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-207",
+    "name": "Kallisseri",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.3363559,
+    "lon": 76.6033317,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-191",
+    "name": "Kattanam",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.1764854,
+    "lon": 76.5629889,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-223",
+    "name": "Kattoor",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.566642,
+    "lon": 76.308784,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-188",
+    "name": "Kayamkulam Govt Hospital Rd",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.171988,
+    "lon": 76.498481,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-197",
+    "name": "Kollakadavu",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.2524973,
+    "lon": 76.5856424,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-192",
+    "name": "Kuttitheruvu jn",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.176729,
+    "lon": 76.5257847,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-201",
+    "name": "Madhava junction",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.2838388,
+    "lon": 76.4545059,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-194",
+    "name": "mangam kuzhiyil",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.2348281,
+    "lon": 76.5898527,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-206",
+    "name": "Mannaar",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.3256887,
+    "lon": 76.5322876,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-204",
+    "name": "Marketjuncion,kacheri junction",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.3136489,
+    "lon": 76.6191415,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-198",
+    "name": "Michel junction",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.2531055,
+    "lon": 76.5403902,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-220",
+    "name": "Muhamma",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.6042494,
+    "lon": 76.3591657,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-187",
+    "name": "Mukkada jn",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.1514893,
+    "lon": 76.513843,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-202",
+    "name": "Mulakuzha",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.3011009,
+    "lon": 76.6315041,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-193",
+    "name": "Muthukulam high school junction",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.2136987,
+    "lon": 76.4614916,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-203",
+    "name": "Nangyarkulangara(Thrikkunnapuzha Road)",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.259619,
+    "lon": 76.460688,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-216",
+    "name": "Power house bridge",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.5005718,
+    "lon": 76.328774,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-190",
+    "name": "Pullukulangara",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.1760545,
+    "lon": 76.4732807,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-224",
+    "name": "Shaktheeswaran Junction",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.695453,
+    "lon": 76.325799,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-221",
+    "name": "Thannermukkom bund",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.6771708,
+    "lon": 76.3926739,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-195",
+    "name": "Thattarambalam",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.2473627,
+    "lon": 76.5205897,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-209",
+    "name": "Thottappalli",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.315957,
+    "lon": 76.387853,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-199",
+    "name": "Thrickunnappuzha",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.258257,
+    "lon": 76.415632,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-225",
+    "name": "thuravoor td junction",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.7681592,
+    "lon": 76.3186806,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-226",
+    "name": "Thyckattushery ferry",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.7753032,
+    "lon": 76.3356964,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-211",
+    "name": "Valanjavazhi(SN Kavala)",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.401926,
+    "lon": 76.357819,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-214",
+    "name": "Valiyakulam junction",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.4818996,
+    "lon": 76.3313591,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-218",
+    "name": "Valyachudukaad",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.475753,
+    "lon": 76.337596,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-205",
+    "name": "Veeyapuram",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.3184482,
+    "lon": 76.4594956,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-04-215",
+    "name": "Zackariya bazar",
+    "district": "Alappuzha",
+    "type": "AI_CAMERA",
+    "lat": 9.4919314,
+    "lon": 76.3263084,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-321",
+    "name": "Aavoli",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9541769,
+    "lon": 76.6278731,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-352",
+    "name": "AM road Perumbavoor – 1",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1161584,
+    "lon": 76.484619,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-350",
+    "name": "AM road Perumbavoor – 2",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1145278,
+    "lon": 76.470115,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-370",
+    "name": "Angadikadvu",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1967274,
+    "lon": 76.3826562,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-07-369",
+    "name": "Angamaly nh jn",
+    "district": "Ernakulam",
+    "type": "LEGACY",
+    "lat": 10.1929715,
+    "lon": 76.3868746,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-322",
+    "name": "Anicadu",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9620057,
+    "lon": 76.6176238,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-339",
+    "name": "Arackapadi",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.0643543,
+    "lon": 76.4617974,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-314",
+    "name": "Aroor",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9144159,
+    "lon": 76.5834088,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-312",
+    "name": "Aroor Thoppumpadi road",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.8872455,
+    "lon": 76.2982202,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-310",
+    "name": "Aryankavu",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.8481617,
+    "lon": 76.4095606,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-360",
+    "name": "Athani",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1556682,
+    "lon": 76.352835,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-347",
+    "name": "Cherukunnam",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1014788,
+    "lon": 76.5417965,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-351",
+    "name": "Iringol",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1155811,
+    "lon": 76.5008799,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-323",
+    "name": "Irumbanam",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.965175,
+    "lon": 76.357405,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-328",
+    "name": "Kaalamukku",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9853721,
+    "lon": 76.2407218,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-329",
+    "name": "Kadathi",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9862008,
+    "lon": 76.5659816,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-354",
+    "name": "Kaduval jn",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1229956,
+    "lon": 76.4733863,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-330",
+    "name": "Kakkadasseri",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9973851,
+    "lon": 76.5987959,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-363",
+    "name": "Kalady Malayattoor road",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1702164,
+    "lon": 76.4449203,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-372",
+    "name": "Karayamparambu – 1",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.2053278,
+    "lon": 76.3825742,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-373",
+    "name": "Karayamparambu – 2",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.2055681,
+    "lon": 76.3820718,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-320",
+    "name": "Karigachira",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.952464,
+    "lon": 76.3586813,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-335",
+    "name": "Keezhillam",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.0497006,
+    "lon": 76.5327291,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-371",
+    "name": "Kidangoor",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1984172,
+    "lon": 76.3960374,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-346",
+    "name": "Koonammavu",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1012887,
+    "lon": 76.2653501,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-340",
+    "name": "Kothamangalam Govt hospital",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.0663089,
+    "lon": 76.6172737,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-338",
+    "name": "Kozhippalli",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.0602047,
+    "lon": 76.6358436,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-313",
+    "name": "Kumbalam Panangad bridge",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9107912,
+    "lon": 76.3165092,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-364",
+    "name": "Malliankara",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1742599,
+    "lon": 76.181373,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-359",
+    "name": "Manjali bridge",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1534003,
+    "lon": 76.2730745,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-357",
+    "name": "Mannam",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.146208,
+    "lon": 76.2546196,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-334",
+    "name": "Mannoor",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.0449882,
+    "lon": 76.53393,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-07-327",
+    "name": "Marine drive",
+    "district": "Ernakulam",
+    "type": "LEGACY",
+    "lat": 9.9802844,
+    "lon": 76.275579,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-362",
+    "name": "Mattoor",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1700655,
+    "lon": 76.4307495,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-367",
+    "name": "Moothakunnam",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1828053,
+    "lon": 76.2048861,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-325",
+    "name": "Mudickal",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9787159,
+    "lon": 76.5793238,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-353",
+    "name": "Muvattupuzha KSRTC junction",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.116601,
+    "lon": 76.4455949,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-326",
+    "name": "Muvattupuzha pvt bus stand",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9791568,
+    "lon": 76.5868065,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-341",
+    "name": "Nangeli padi",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.0698332,
+    "lon": 76.6016197,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-361",
+    "name": "Nayathodu, Mattor airport road",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1635835,
+    "lon": 76.4037938,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-317",
+    "name": "Near Alexander Parampithara bridge",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9294878,
+    "lon": 76.29045,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-315",
+    "name": "Nettoor",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9151663,
+    "lon": 76.3167999,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-333",
+    "name": "Njarackal",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.0385272,
+    "lon": 76.2197479,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-344",
+    "name": "Odackali",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.0893592,
+    "lon": 76.5643124,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-336",
+    "name": "Oonukal",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.0522005,
+    "lon": 76.7056461,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-348",
+    "name": "Paathipalam",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1077311,
+    "lon": 76.4757111,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-318",
+    "name": "Parippu jn",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9354897,
+    "lon": 76.2528456,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-332",
+    "name": "Pattimattom",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.0240838,
+    "lon": 76.4541183,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-349",
+    "name": "Perumbavoor signal MC road",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1114288,
+    "lon": 76.4790709,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-356",
+    "name": "Perumpadanna North Paravoor",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1411133,
+    "lon": 76.2031983,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-311",
+    "name": "Puthenkavu",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.8570157,
+    "lon": 76.3836426,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-365",
+    "name": "TELK – 2",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1780564,
+    "lon": 76.3781394,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-358",
+    "name": "Thamara valavu North Paravoor",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.1498244,
+    "lon": 76.2421922,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-345",
+    "name": "Thaqua nagar Thandekad",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.0969468,
+    "lon": 76.4503685,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-319",
+    "name": "Thiruvankulam",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9456043,
+    "lon": 76.3697717,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-316",
+    "name": "Udyamperoor",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9171323,
+    "lon": 76.3626331,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-324",
+    "name": "Valakom",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9782523,
+    "lon": 76.5302171,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-342",
+    "name": "Varappuzha bridge – 1",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.0771118,
+    "lon": 76.2766201,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-343",
+    "name": "Varappuzha bridge – 2",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.0792993,
+    "lon": 76.2741605,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-331",
+    "name": "Vazhappally",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 9.9979554,
+    "lon": 76.5720812,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-368",
+    "name": "Vengoor",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.183973,
+    "lon": 76.4059552,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-07-337",
+    "name": "Vimalagiri College junction",
+    "district": "Ernakulam",
+    "type": "AI_CAMERA",
+    "lat": 10.0589852,
+    "lon": 76.6154853,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-304",
+    "name": "1st mile",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.6187621,
+    "lon": 77.1581861,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-275",
+    "name": "Adimali 1",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 10.0144024,
+    "lon": 76.9449092,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-274",
+    "name": "Adimali 2",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 10.0157731,
+    "lon": 76.9531487,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-282",
+    "name": "Al azhar college",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.908105,
+    "lon": 76.7211201,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-302",
+    "name": "Anackara",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.6628398,
+    "lon": 77.1595825,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-285",
+    "name": "Boys high school junction",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.9004221,
+    "lon": 76.7212189,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-295",
+    "name": "Cheruthoni",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.8433871,
+    "lon": 76.9847038,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-272",
+    "name": "GH road",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 10.0882902,
+    "lon": 77.0602522,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-286",
+    "name": "Kaarickode",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.9002655,
+    "lon": 76.7295821,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-300",
+    "name": "Kanchiyar",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.7456309,
+    "lon": 77.0769403,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-290",
+    "name": "Kanjiramattom junction",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.895991,
+    "lon": 76.7188127,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-291",
+    "name": "Karimban",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.8926749,
+    "lon": 76.9721809,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-299",
+    "name": "Kattappana",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.7558938,
+    "lon": 77.1189376,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-298",
+    "name": "Kattappana 2 erattayar road",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.7604431,
+    "lon": 77.1150917,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-292",
+    "name": "Kolani",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.8881432,
+    "lon": 76.6966309,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-287",
+    "name": "Kolani parackadavu",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.8991448,
+    "lon": 76.6983965,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-306",
+    "name": "Kumily",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.6066012,
+    "lon": 77.1634271,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-305",
+    "name": "Kuttikanam Elappara road Pallickunn",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.6108159,
+    "lon": 76.9689827,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-307",
+    "name": "Kuttikanam(Kuttikanam Mundakayam road)",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.5792949,
+    "lon": 76.970636,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-289",
+    "name": "Manakkad junction",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.8965838,
+    "lon": 76.7056595,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-284",
+    "name": "Mangattu kavala",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.9023879,
+    "lon": 76.7260507,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-294",
+    "name": "Mrala",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.8575367,
+    "lon": 76.729575,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-309",
+    "name": "Mundakkayam(Mundakayam Kuttikanam road)",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.5389935,
+    "lon": 76.9010992,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-288",
+    "name": "Municipal park",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.89729,
+    "lon": 76.7117988,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-273",
+    "name": "Munnar,theatre bazar",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 10.0771903,
+    "lon": 77.0630119,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-279",
+    "name": "Murickassery",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.9135625,
+    "lon": 77.0097104,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-281",
+    "name": "muthalakodam",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.9108572,
+    "lon": 76.7342344,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-296",
+    "name": "Nedumkandam",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.8396219,
+    "lon": 77.1574032,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-276",
+    "name": "Pooppara junction",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.9766977,
+    "lon": 77.2087779,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-278",
+    "name": "Rajakkad",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.9629834,
+    "lon": 77.0994237,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-277",
+    "name": "Rajakumari",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.9686208,
+    "lon": 77.1513102,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-297",
+    "name": "Thankamani",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.8382501,
+    "lon": 77.0394942,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-293",
+    "name": "Thopramkudy",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.8776912,
+    "lon": 77.0563842,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-301",
+    "name": "Upputhura",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.6972272,
+    "lon": 77.0206534,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-308",
+    "name": "Vandiperiyar",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.5714768,
+    "lon": 77.0888218,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-280",
+    "name": "Vengalloor",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.9123434,
+    "lon": 76.6975596,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-283",
+    "name": "Vengalloor 2",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.9077899,
+    "lon": 76.7081101,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-06-303",
+    "name": "Wagamon",
+    "district": "Idukki",
+    "type": "AI_CAMERA",
+    "lat": 9.6498758,
+    "lon": 76.9263138,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-662",
+    "name": "Alakode",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.18592,
+    "lon": 75.4661353,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-626",
+    "name": "Ancharakandi (airport Kannur town road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.8805577,
+    "lon": 75.5065498,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-628",
+    "name": "Chakkarakkal (Kannur Mattannur road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.8890056,
+    "lon": 75.4749554,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-625",
+    "name": "chalad(kannur valapattanam road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.8804855,
+    "lon": 75.3549242,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-633",
+    "name": "Chalode (Mattannur Kannur road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.9295082,
+    "lon": 75.5041523,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-630",
+    "name": "Chathurakinar (Mattannur Kannur town road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.9002026,
+    "lon": 75.4177261,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-663",
+    "name": "Cherupuzha",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.2717,
+    "lon": 75.3607989,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-654",
+    "name": "Chiravakku, Thaliparambu (Payyannur Kannur road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.04193,
+    "lon": 75.3557175,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-644",
+    "name": "Irikkur (Irrikkur Thaliparamb road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.9912659,
+    "lon": 75.5486746,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-643",
+    "name": "Iritty (Iritty bridge Thalassery road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.9879909,
+    "lon": 75.6766897,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-642",
+    "name": "Iritty (Thalassery Iritty bridge)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.9877967,
+    "lon": 75.676975,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-639",
+    "name": "Kambil",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.9667248,
+    "lon": 75.3966976,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-661",
+    "name": "Kannur City Hospital",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.862681,
+    "lon": 75.36932,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-637",
+    "name": "Keeriyad",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.926778,
+    "lon": 75.358927,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-658",
+    "name": "Keloth, Payyannur",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.1003456,
+    "lon": 75.1959322,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-617",
+    "name": "Koduvalli gate NH( Kannur Kozhikode road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.7664752,
+    "lon": 75.4780014,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-618",
+    "name": "Koduvalli gate NH(Kozhikode Kannur road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.7678483,
+    "lon": 75.4779841,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-619",
+    "name": "Koothuparmba (Iritty Thalassery road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.830353,
+    "lon": 75.566231,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-649",
+    "name": "Madayipara",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.0306018,
+    "lon": 75.2597554,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-636",
+    "name": "Mangattuparamb",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.984387,
+    "lon": 75.365851,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-653",
+    "name": "Manna (Thaliparamba Iritty road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.0405948,
+    "lon": 75.3621689,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-632",
+    "name": "Mattannoor hospital jn(Thalasseri Iritty road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.928776,
+    "lon": 75.5722341,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-634",
+    "name": "Mattannur (Mattannur airport road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.9312353,
+    "lon": 75.570094,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-635",
+    "name": "Mattool south,(pazhayangadi matool road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.9547775,
+    "lon": 75.2976538,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-645",
+    "name": "Mayyil",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.9941168,
+    "lon": 75.4493131,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-623",
+    "name": "Mele chovva",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.8716127,
+    "lon": 75.3970265,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-622",
+    "name": "Mele chovva(Mattannur Kannur road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.8715848,
+    "lon": 75.3963422,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-624",
+    "name": "Muneeswaram Kovil Road",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.8737952,
+    "lon": 75.3648651,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-13-615",
+    "name": "New bus stand Thalassery - 1",
+    "district": "Kannur",
+    "type": "LEGACY",
+    "lat": 11.749234,
+    "lon": 75.494732,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-13-616",
+    "name": "New bus stand Thalassery - 2",
+    "district": "Kannur",
+    "type": "LEGACY",
+    "lat": 11.7499913,
+    "lon": 75.4945412,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-614",
+    "name": "Parimadam, new Mahe",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.7090935,
+    "lon": 75.5285023,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-640",
+    "name": "Payancherimukku (Paiancheri junction Peravoor road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.9828667,
+    "lon": 75.6765888,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-641",
+    "name": "Payincheri ( Peravoor Payincheri junction)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.9830851,
+    "lon": 75.6763749,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-656",
+    "name": "Payyavoor (Sreekandapuram Payyavoor road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.0600183,
+    "lon": 75.5780667,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-657",
+    "name": "Payyavoor Town",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.0602602,
+    "lon": 75.5816134,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-647",
+    "name": "Pazhangadi - 2,(Payyannur Kannur road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.0244983,
+    "lon": 75.2667814,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-638",
+    "name": "Punnad(Iritty Kannur road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.9640264,
+    "lon": 75.6555858,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-646",
+    "name": "Puthiyangadi (Chootad beach Mattool road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.0201885,
+    "lon": 75.2452514,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-631",
+    "name": "Puthiyatheru (Kannur Kasargod road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.9159266,
+    "lon": 75.3603604,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-655",
+    "name": "Sreekandapuram (Thaliparamb Sreekandapuram road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.0449139,
+    "lon": 75.5067302,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-659",
+    "name": "Sumangali cinemas Payyannur",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.111484,
+    "lon": 75.2103743,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-627",
+    "name": "Thalap",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.8855771,
+    "lon": 75.3724035,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-621",
+    "name": "Thayil",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.8576653,
+    "lon": 75.3905845,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-620",
+    "name": "Thottada",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.85321,
+    "lon": 75.4144505,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-652",
+    "name": "Ulikkal (Payyavoor Ulikkal jn)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.0405404,
+    "lon": 75.6608077,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-651",
+    "name": "Ulikkal (Ulikkal jn Iritty road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.0377988,
+    "lon": 75.6654549,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-629",
+    "name": "Uravachal (Thalasseri Mattannur road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.896022,
+    "lon": 75.5848623,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-650",
+    "name": "Vallithode (Mysore Iritty road)",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 12.0348706,
+    "lon": 75.7135956,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-13-660",
+    "name": "Vankulath Vayal",
+    "district": "Kannur",
+    "type": "AI_CAMERA",
+    "lat": 11.920861,
+    "lon": 75.334701,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-676",
+    "name": "Athinhal",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.3376623,
+    "lon": 75.0784931,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-703",
+    "name": "Badiadka 1",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.5915258,
+    "lon": 75.0727518,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-702",
+    "name": "Badiadka 2",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.5889549,
+    "lon": 75.0735903,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-681",
+    "name": "Bakel bridge",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.4011767,
+    "lon": 75.0300701,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-697",
+    "name": "Ballath(Chammattam vayal Jn)",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.320304,
+    "lon": 75.109091,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-710",
+    "name": "Bandadka",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.498763,
+    "lon": 75.267684,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-706",
+    "name": "Bandiyod",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.640146,
+    "lon": 74.929356,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-692",
+    "name": "Bovikanam",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.5073772,
+    "lon": 75.0951861,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-669",
+    "name": "Cheemeni",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.2356857,
+    "lon": 75.2254634,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-693",
+    "name": "Cherkkala Jn",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.5088862,
+    "lon": 75.0550834,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-14-668",
+    "name": "Cheruvathur",
+    "district": "Kasaragod",
+    "type": "LEGACY",
+    "lat": 12.2164242,
+    "lon": 75.1616295,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-679",
+    "name": "Chithari",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.3553907,
+    "lon": 75.0696797,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-672",
+    "name": "Choyyomkode",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.2877159,
+    "lon": 75.1920833,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-709",
+    "name": "Hosangadi",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.7058917,
+    "lon": 74.9051556,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-695",
+    "name": "Hosdurg(Puthyakotta)",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.31446,
+    "lon": 75.091357,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-677",
+    "name": "Kalanad Jn-1",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.451513,
+    "lon": 75.021879,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-683",
+    "name": "Kalanad Jn-2",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.449719,
+    "lon": 75.022649,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-667",
+    "name": "Kalikadavu",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.1902242,
+    "lon": 75.1690525,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-14-674",
+    "name": "Kanjangad 1",
+    "district": "Kasaragod",
+    "type": "LEGACY",
+    "lat": 12.3212415,
+    "lon": 75.0867516,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-14-675",
+    "name": "Kanjangad 2",
+    "district": "Kasaragod",
+    "type": "LEGACY",
+    "lat": 12.3243146,
+    "lon": 75.0855057,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-691",
+    "name": "Kottacheri ROB-Beach road",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.322836,
+    "lon": 75.081675,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-698",
+    "name": "Kottapuram(Nileswaram Rd)",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.249084,
+    "lon": 75.126109,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-705",
+    "name": "Kumbla 1",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.5928533,
+    "lon": 74.9457975,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-704",
+    "name": "Kumbla 2",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.5927136,
+    "lon": 74.9465324,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-685",
+    "name": "Kundamkuzhi",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.4570792,
+    "lon": 75.1404915,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-687",
+    "name": "Kuttikol",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.4770414,
+    "lon": 75.2112265,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-678",
+    "name": "Madiyan",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.3484913,
+    "lon": 75.0735829,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-688",
+    "name": "Madiyan Jn, Madiyan-Kulom road",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.350334,
+    "lon": 75.074037,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-686",
+    "name": "Meleparmba",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.469445,
+    "lon": 75.0085679,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-699",
+    "name": "Mulleria",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.5482735,
+    "lon": 75.1652015,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-700",
+    "name": "Nadakkav-Udinar Rd",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.160854,
+    "lon": 75.171329,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-670",
+    "name": "Neeleshwaram",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.2555602,
+    "lon": 75.130433,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-682",
+    "name": "Odayamchal",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.4015902,
+    "lon": 75.2038907,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-689",
+    "name": "Old bus stand Jn, MG Road",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.5009051,
+    "lon": 74.9897368,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-666",
+    "name": "Padanna",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.1777147,
+    "lon": 75.1469665,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-684",
+    "name": "Palakkunnu",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.42277,
+    "lon": 75.0225784,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-680",
+    "name": "Pallikere",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.3870967,
+    "lon": 75.0445749,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-671",
+    "name": "Panathur",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.457685,
+    "lon": 75.353556,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-708",
+    "name": "Perla",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.637022,
+    "lon": 75.102964,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-690",
+    "name": "Press club Jn",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.5046935,
+    "lon": 74.9937654,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-673",
+    "name": "Puthiyakotta",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.3117908,
+    "lon": 75.0939422,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-701",
+    "name": "Seethangoli",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.5872377,
+    "lon": 75.0016783,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-696",
+    "name": "TB road, Kanhangad",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.31429,
+    "lon": 75.091028,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-665",
+    "name": "Thankayam mukk",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.1439476,
+    "lon": 75.1823616,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-664",
+    "name": "Thrikkaripur",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.1432324,
+    "lon": 75.1774622,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-14-707",
+    "name": "Uppala-Bekur Road, Kaikumba",
+    "district": "Kasaragod",
+    "type": "AI_CAMERA",
+    "lat": 12.664898,
+    "lon": 74.921597,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-138",
+    "name": "Alappat Jn, Kulakkada",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0803718,
+    "lon": 76.7529852,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-115",
+    "name": "Anchal Jn, Kulathupuzha road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.9274682,
+    "lon": 76.9133146,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-105",
+    "name": "Ayoor, Trivandrum road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8955354,
+    "lon": 76.8620022,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-134",
+    "name": "Bharanikavu Jn",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0595063,
+    "lon": 76.6391344,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-100",
+    "name": "Chadayamangalam",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8736165,
+    "lon": 76.8695075,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-140",
+    "name": "Chakkuvally Jn",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0886587,
+    "lon": 76.6382357,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-122",
+    "name": "Ezhukone, Kottarakkara road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.9806723,
+    "lon": 76.7213028,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-95",
+    "name": "Hospital Jn, Kadakkal, Kulathupuzha road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.826195,
+    "lon": 76.917526,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-104",
+    "name": "Kannanalloor Jn, Kundara road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8949073,
+    "lon": 76.6819167,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-128",
+    "name": "Karalimukk Jn",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0243105,
+    "lon": 76.606057,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-123",
+    "name": "Karikkam, Kottarakkara road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.992999,
+    "lon": 76.7920006,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-112",
+    "name": "Karikkod, Kundara road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.9168397,
+    "lon": 76.6325294,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-133",
+    "name": "Karunagappally Jn",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0484933,
+    "lon": 76.5363593,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-103",
+    "name": "Kollam railway station, Karbala to Chinnakkada road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8856396,
+    "lon": 76.5966519,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-99",
+    "name": "Kottiyam Jn, Kannanalloor road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8660198,
+    "lon": 76.6709043,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-98",
+    "name": "Kottiyam Jn, towards Kollam",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8659031,
+    "lon": 76.671286,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-108",
+    "name": "Kulathooppuzha Jn, Madathara road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.9038094,
+    "lon": 77.0574798,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-129",
+    "name": "Kunnikode, Kottarakkara road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0262467,
+    "lon": 76.8508431,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-SVDS-02-113",
+    "name": "Kureepuzha",
+    "district": "Kollam",
+    "type": "SPEED",
+    "lat": 8.9220989,
+    "lon": 76.5829645,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-93",
+    "name": "Madathara Jn, Thenmala road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8178617,
+    "lon": 77.0146428,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-SVDS-02-111",
+    "name": "Mangad",
+    "district": "Kollam",
+    "type": "SPEED",
+    "lat": 8.9146219,
+    "lon": 76.6158726,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-126",
+    "name": "Market Jn Kottarakkara, Puthoor road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0063966,
+    "lon": 76.7721014,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-106",
+    "name": "Mukhathala, Kollam road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8972983,
+    "lon": 76.6666695,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-120",
+    "name": "Mukkada, Kundara road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.9592251,
+    "lon": 76.6767568,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-131",
+    "name": "Mynagappally - Sasthamkotta road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0423429,
+    "lon": 76.585005,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-135",
+    "name": "Nediyavila Jn",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.061752,
+    "lon": 76.6746959,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-94",
+    "name": "Nilamel Jn, Parippally road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8236526,
+    "lon": 76.8811416,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-142",
+    "name": "Oachira Bypass Jn,",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.1293042,
+    "lon": 76.5153318,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-119",
+    "name": "Odanavattom",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.9450739,
+    "lon": 76.7718315,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-96",
+    "name": "Ooranvila, Chathannoor, bus stand Jn",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8586276,
+    "lon": 76.7235559,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-101",
+    "name": "Oyoor Jn, Poyappally road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8747709,
+    "lon": 76.7738671,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-107",
+    "name": "Palakadavu",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.9024596,
+    "lon": 76.6204293,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-91",
+    "name": "Parippally Jn, Chadayamangalam road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8122447,
+    "lon": 76.7590673,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-92",
+    "name": "Parippally Jn, towards Paravoor",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8125148,
+    "lon": 76.7585943,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-141",
+    "name": "Pathanapuram",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0888818,
+    "lon": 76.8560478,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-136",
+    "name": "Patharam. High School Jn. Karunagappally road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0751864,
+    "lon": 76.6050413,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-117",
+    "name": "Pavoor Vayal Jn",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.9367684,
+    "lon": 76.613282,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-110",
+    "name": "Pooyappally, Oyoor road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.9065533,
+    "lon": 76.7623571,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-127",
+    "name": "Punaloor, Kottarakkara road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0176838,
+    "lon": 76.9255281,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-137",
+    "name": "Puthiyakavu Jn",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0781564,
+    "lon": 76.5316868,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-130",
+    "name": "Puthoor, Kottarakkara road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0416382,
+    "lon": 76.7151043,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-109",
+    "name": "Ramankulangara, Kollam road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.9047572,
+    "lon": 76.5622133,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-125",
+    "name": "Randu road Jn",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0020333,
+    "lon": 76.6628836,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-116",
+    "name": "Sakthikulangara",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.9296026,
+    "lon": 76.5495661,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-132",
+    "name": "Sasthamkotta",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0432876,
+    "lon": 76.625558,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-102",
+    "name": "SN College Jn",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8810515,
+    "lon": 76.6003846,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-139",
+    "name": "Thazhava Jn",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.0875852,
+    "lon": 76.5543571,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-121",
+    "name": "Thenmala Jn Chenkotta road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.967805,
+    "lon": 77.0704108,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-97",
+    "name": "Thirumukk Jn, Chathannoor",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.8617743,
+    "lon": 76.7065132,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-124",
+    "name": "Titanium Jn, Sasthamkotta road",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 9.000891,
+    "lon": 76.5353628,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-114",
+    "name": "Vadakke Jn, Nedumoncavu",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.924849,
+    "lon": 76.7361317,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-02-118",
+    "name": "Vettuthara Jn",
+    "district": "Kollam",
+    "type": "AI_CAMERA",
+    "lat": 8.9418012,
+    "lon": 76.5391648,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-252",
+    "name": "Aaniyilapp, Eerattupetta",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.679143,
+    "lon": 76.7883634,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-256",
+    "name": "Almanar HSS, Erattupetta",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.6910434,
+    "lon": 76.782137,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-253",
+    "name": "Aruvithura church - 1, Erattupetta",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.6856967,
+    "lon": 76.7770483,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-254",
+    "name": "Aruvithura Church - 2, Earttupetta",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.6861883,
+    "lon": 76.77715,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-251",
+    "name": "Central junction – 1",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.6784259,
+    "lon": 76.5579359,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-249",
+    "name": "Central junction – 2",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.6644781,
+    "lon": 76.5537774,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-270",
+    "name": "Govt hospital junction",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.7859703,
+    "lon": 76.4541625,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-262",
+    "name": "Head post office Pala – 1",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.7097633,
+    "lon": 76.6788096,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-260",
+    "name": "Head post office Pala – 2",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.7058014,
+    "lon": 76.6695493,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-236",
+    "name": "Kanjirappally",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.5603616,
+    "lon": 76.8106445,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-232",
+    "name": "Kannanperoor bridge – 1",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.4698699,
+    "lon": 76.5295594,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-233",
+    "name": "Kannanperoor bridge – 2",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.4704057,
+    "lon": 76.5294309,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-234",
+    "name": "Karukachal – 1",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.5007746,
+    "lon": 76.635727,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-235",
+    "name": "Karukachal – 2",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.5046767,
+    "lon": 76.6406555,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-230",
+    "name": "Kattachira",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.676098,
+    "lon": 76.589123,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-243",
+    "name": "KK road Kanjikuzhi",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.5885892,
+    "lon": 76.5364632,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-239",
+    "name": "Kodimatha - 2, Manipuzha",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.5660538,
+    "lon": 76.5186147,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-241",
+    "name": "Kodimatha – 1",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.5727248,
+    "lon": 76.5196126,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-242",
+    "name": "Kottayam Kumaly road",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.5883523,
+    "lon": 76.539343,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-244",
+    "name": "Kottayam Kumarakom road – 1",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.5946188,
+    "lon": 76.5208013,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-245",
+    "name": "Kottayam Kumarakom road – 2",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.5951792,
+    "lon": 76.5176962,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-228",
+    "name": "Laikadu bridge – 1",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.4296846,
+    "lon": 76.5446039,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-257",
+    "name": "Masjid noor juma masjid, Erattupetta 1",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.6932172,
+    "lon": 76.7702609,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-258",
+    "name": "Masjid Noor Juma Masjid, Erattupetta 2",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.6945708,
+    "lon": 76.7671927,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-246",
+    "name": "Nagampadom bridge – 1",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.5987549,
+    "lon": 76.528686,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-247",
+    "name": "Nagampadom bridge – 2",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.6104973,
+    "lon": 76.5333283,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-269",
+    "name": "Near Govt hospital Thalayolaparambu",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.7828854,
+    "lon": 76.4550842,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-265",
+    "name": "Near KSEB Pala - 1",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.7172254,
+    "lon": 76.6827236,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-267",
+    "name": "Near KSEB Pala – 2",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.7202748,
+    "lon": 76.6795251,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-255",
+    "name": "Near Mubarak Masjid, Nadaykkal",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.6902408,
+    "lon": 76.7862001,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-237",
+    "name": "Near Police station, Ponkunnam, KK road",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.5621733,
+    "lon": 76.7721317,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-271",
+    "name": "Near Thalappara junction",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.7877782,
+    "lon": 76.4589748,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-240",
+    "name": "Pala Road - Ponkunnam",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.5687085,
+    "lon": 76.7533038,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-231",
+    "name": "Parelappally church",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.456794,
+    "lon": 76.552288,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-261",
+    "name": "Ponkunnam Bridge – 1",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.7096535,
+    "lon": 76.6825593,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-259",
+    "name": "Ponkunnam Bridge – 2",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.7044824,
+    "lon": 76.6840418,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-238",
+    "name": "Ponkunnam Police station Pala road",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.5641394,
+    "lon": 76.7622764,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-1-kottayam-prasannamkada",
+    "name": "Prasannamkada",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.7554903,
+    "lon": 76.4831981,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-268",
+    "name": "RV Junction Pala – 1",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.7319086,
+    "lon": 76.6926096,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-266",
+    "name": "RV junction Pala – 2",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.71725,
+    "lon": 76.689245,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-263",
+    "name": "SRTO 1 Pala",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.7115617,
+    "lon": 76.6993877,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-264",
+    "name": "SRTO 2 Pala",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.7118116,
+    "lon": 76.6933798,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-250",
+    "name": "St. Joseph church, Paika town – 1",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.6740319,
+    "lon": 76.6999364,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-05-248",
+    "name": "St. Joseph church, Paika town – 2",
+    "district": "Kottayam",
+    "type": "AI_CAMERA",
+    "lat": 9.6531759,
+    "lon": 76.7240796,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-571",
+    "name": "2/6 Koothali",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.5922584,
+    "lon": 75.7667704,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-536",
+    "name": "Anakuzhikara(Kuttikattur)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.2666833,
+    "lon": 75.8842633,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-555",
+    "name": "Balusseri",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.447831,
+    "lon": 75.8259111,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-525",
+    "name": "Beypore",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.1705624,
+    "lon": 75.8060496,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-531",
+    "name": "Calicut beach",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.2524414,
+    "lon": 75.7710548,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-576",
+    "name": "Cheriyakumbalam",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.6452441,
+    "lon": 75.7548728,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-586",
+    "name": "Chettuvetti, Nadapuram",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.689381,
+    "lon": 75.6509827,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-539",
+    "name": "Chevarambalam",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.2769294,
+    "lon": 75.8090819,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-579",
+    "name": "Edacheri",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.6637881,
+    "lon": 75.6225818,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-559",
+    "name": "Engapuzha",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.4687164,
+    "lon": 75.969365,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-553",
+    "name": "Erakkulam(Vengeri-Balusseri road)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.321614,
+    "lon": 75.804377,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-566",
+    "name": "Kakkad",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.552718,
+    "lon": 75.7631417,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-582",
+    "name": "Kakkattil",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.6785905,
+    "lon": 75.7006596,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-585",
+    "name": "Kallachi",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.6883248,
+    "lon": 75.6705233,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-528",
+    "name": "Kallayi",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.23285,
+    "lon": 75.7890086,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-581",
+    "name": "Kappad(Thiruvangoor-Kappad beach road)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.380664,
+    "lon": 75.725784,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-551",
+    "name": "Karikkamkulam(Kakkdoi-Eranhipalam road)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.291377,
+    "lon": 75.789094,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-544",
+    "name": "Kattangal",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.3189273,
+    "lon": 75.9408863,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-537",
+    "name": "Kavil(Omasseri-Koduvalli Rd)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.36848,
+    "lon": 75.929739,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-563",
+    "name": "Kizhur",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.5217922,
+    "lon": 75.6337841,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-560",
+    "name": "Korappuzha(Kozhikode city-Vengalam Road)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.359801,
+    "lon": 75.742052,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-541",
+    "name": "Kunnamangalam",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.3041606,
+    "lon": 75.8720608,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-577",
+    "name": "Kuttiadi",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.6513964,
+    "lon": 75.7501973,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-575",
+    "name": "Kuyimbil, Paleri",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.6246159,
+    "lon": 75.7569538,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-546",
+    "name": "Madrasa Bazar, Koduvalli",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.3449823,
+    "lon": 75.9002766,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-534",
+    "name": "Mananchira",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.2560168,
+    "lon": 75.7789798,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-11-532",
+    "name": "Mananchira(PVDS)",
+    "district": "Kozhikode",
+    "type": "LEGACY",
+    "lat": 11.2531797,
+    "lon": 75.7794451,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-527",
+    "name": "Mathottam",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.210226,
+    "lon": 75.7978085,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-583",
+    "name": "Meppayil(Meppayil-Vadakara town road)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.589991,
+    "lon": 75.604843,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-564",
+    "name": "Meppayyur",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.5292994,
+    "lon": 75.7079807,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-543",
+    "name": "Mukkam(Kodiyathur)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.3175814,
+    "lon": 75.9963532,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-584",
+    "name": "Nadapuram",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.6862882,
+    "lon": 75.6557102,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-561",
+    "name": "Naduvanoor",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.4813869,
+    "lon": 75.7748398,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-524",
+    "name": "Nallalam",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.1684836,
+    "lon": 75.830626,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-526",
+    "name": "Nallur",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.171417,
+    "lon": 75.8392795,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-552",
+    "name": "Nanmanda",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.4196956,
+    "lon": 75.8311491,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-535",
+    "name": "Narikkuni",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.367075,
+    "lon": 75.862449,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-578",
+    "name": "Orkkaterry",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.654627,
+    "lon": 75.6045249,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-580",
+    "name": "Paikkalangadi, Thottilpalam",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.6716551,
+    "lon": 75.7700029,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-567",
+    "name": "Pannimukku",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.5644508,
+    "lon": 75.7232368,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-548",
+    "name": "Pantheernkaav(Mankav road)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.230238,
+    "lon": 75.84634,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-11-533",
+    "name": "Pavamani road",
+    "district": "Kozhikode",
+    "type": "LEGACY",
+    "lat": 11.255147,
+    "lon": 75.7849024,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-542",
+    "name": "Pavangad",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.3080838,
+    "lon": 75.7585692,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-562",
+    "name": "Payyoli Beach road",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.512781,
+    "lon": 75.612925,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-568",
+    "name": "Perambra",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.5653784,
+    "lon": 75.7557163,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-573",
+    "name": "Peruvattam Thaazha(Vadakara town road)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.608133,
+    "lon": 75.580708,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-545",
+    "name": "Poonoor (Actual Location name - Eranhikkal)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.3343452,
+    "lon": 75.7636489,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-547",
+    "name": "Puladikkunn Jn(Eranhikkal-Puladikkunn road)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.333988,
+    "lon": 75.76279,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-558",
+    "name": "Purakkatteri(Atholi-NH road)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.342558,
+    "lon": 75.760904,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-549",
+    "name": "Puthoormadam(Perumanna pantheernakav road)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.236431,
+    "lon": 75.867988,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-538",
+    "name": "Ramanattukara West(Ferok road)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.179588,
+    "lon": 75.853828,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-569",
+    "name": "Sand Banks Road-Vadakara",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.590646,
+    "lon": 75.581227,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-11-530",
+    "name": "Station link road",
+    "district": "Kozhikode",
+    "type": "LEGACY",
+    "lat": 11.2467066,
+    "lon": 75.7824073,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-554",
+    "name": "Thazhe Omasseri",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.4359625,
+    "lon": 75.902343,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-570",
+    "name": "Thiruvallur",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.5906214,
+    "lon": 75.669959,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-565",
+    "name": "Thiruvangoor(Atholi-Thiruvangoor Jn road)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.383603,
+    "lon": 75.7383001,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-557",
+    "name": "Ulliyeri",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.4490159,
+    "lon": 75.7744452,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-572",
+    "name": "Vadakara Old bus stand",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.5965001,
+    "lon": 75.589191,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-529",
+    "name": "Vaidyarangadi(Palakkad road)",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.178204,
+    "lon": 75.879253,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-550",
+    "name": "Vattakkundungal",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.4019976,
+    "lon": 75.9279973,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-556",
+    "name": "Vattoli bazar",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.4478408,
+    "lon": 75.860113,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-540",
+    "name": "Vellimadukunnu",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.2929812,
+    "lon": 75.8225989,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-11-574",
+    "name": "Villiappally",
+    "district": "Kozhikode",
+    "type": "AI_CAMERA",
+    "lat": 11.6239702,
+    "lon": 75.6269277,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-517",
+    "name": "Alungal, pulikkal",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.1685592,
+    "lon": 75.9277066,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-488",
+    "name": "Amminikkad, School padi",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.967327,
+    "lon": 76.2739885,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-520",
+    "name": "Arekode",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.239719,
+    "lon": 76.0466381,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-514",
+    "name": "Changaramkulam",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.736071,
+    "lon": 76.028617,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-497",
+    "name": "Chattiparambu",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.9990592,
+    "lon": 76.0889117,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-519",
+    "name": "Cherumon,Edavanna",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.2250824,
+    "lon": 76.1460753,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-495",
+    "name": "Edarikode",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.9920809,
+    "lon": 75.9798434,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-521",
+    "name": "Edavannapara",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.2454836,
+    "lon": 75.9737879,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-492",
+    "name": "Jubilee Jn, Angadippuram",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.9758588,
+    "lon": 76.2121076,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-513",
+    "name": "Kadappadi valluvampuram",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.1273662,
+    "lon": 76.0475671,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-481",
+    "name": "Kadungathukund",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.939883,
+    "lon": 75.982135,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-477",
+    "name": "Kariparamba",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.041908,
+    "lon": 75.898306,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-478",
+    "name": "Kavil padi ,Edappal",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.8053098,
+    "lon": 76.0079801,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-505",
+    "name": "KK Jn, Biyyam",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.786412,
+    "lon": 75.951539,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-496",
+    "name": "Kodakkal",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.851352,
+    "lon": 76.027689,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-509",
+    "name": "Kodakkallu, Kunnumpuram",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.0791782,
+    "lon": 75.9497724,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-516",
+    "name": "Kodangad (Kozhikode-Malappuram road)",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.140534,
+    "lon": 75.9763733,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-508",
+    "name": "Kolathuparamba(Kottakkal-Malappuram road)",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.015905,
+    "lon": 76.014906,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-506",
+    "name": "Konompara, Melmuri",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.0640438,
+    "lon": 76.0782104,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-501",
+    "name": "Koottilangadi",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.0338985,
+    "lon": 76.0998075,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-475",
+    "name": "Kootumuchi",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.088412,
+    "lon": 75.868781,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-483",
+    "name": "Kottapuram",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.8813178,
+    "lon": 76.0857491,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-504",
+    "name": "Kuttalur",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.0522243,
+    "lon": 75.9922435,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-482",
+    "name": "Kuttikalathani",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.925323,
+    "lon": 75.997456,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-489",
+    "name": "Manathumangalam",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.995808,
+    "lon": 76.222475,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-500",
+    "name": "Mankada, Verumpulakkal",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.027564,
+    "lon": 76.1697813,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-507",
+    "name": "Marancheri",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.758934,
+    "lon": 75.966826,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-487",
+    "name": "Moonnakkal",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.897823,
+    "lon": 76.077103,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-518",
+    "name": "Muchikachola, Naduvath",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.2090312,
+    "lon": 76.2263042,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-490",
+    "name": "Nadakkavu, Tanur",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.9715196,
+    "lon": 75.8830613,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-476",
+    "name": "Naduvattom",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.7695449,
+    "lon": 76.0150708,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-515",
+    "name": "Nelli parambu, Manjeri",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.1306266,
+    "lon": 76.114212,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-502",
+    "name": "Nooradi bridge",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.0389752,
+    "lon": 76.0692699,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-486",
+    "name": "Onappuda, Kulathoor",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.941303,
+    "lon": 76.1495703,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-493",
+    "name": "padapparambu",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.988062,
+    "lon": 76.1067626,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-523",
+    "name": "Palunda",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.3460552,
+    "lon": 76.2859471,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-510",
+    "name": "Pandikkad(Payyapramba)",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.103687,
+    "lon": 76.2300951,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-479",
+    "name": "Parambilangadi",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.987125,
+    "lon": 75.994884,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-503",
+    "name": "Parappanangadi",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.0423916,
+    "lon": 75.8614466,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-491",
+    "name": "Perinthalmanna",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.9739366,
+    "lon": 76.23663,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-480",
+    "name": "Perunthallur",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.8424255,
+    "lon": 75.9449917,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-499",
+    "name": "Perunthallur-2",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.837815,
+    "lon": 75.946806,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-484",
+    "name": "Pulamanthole",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.899838,
+    "lon": 76.1903065,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-498",
+    "name": "Puthur bridge",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.0059765,
+    "lon": 76.0125341,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-494",
+    "name": "Thadathil valavu",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.990823,
+    "lon": 76.1767303,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-522",
+    "name": "Thazhe chandhakunnu(Janathapadi padikkunn)",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.2841601,
+    "lon": 76.2373321,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-485",
+    "name": "Thazhe palam, Tirur",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 10.916645,
+    "lon": 75.9182096,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-512",
+    "name": "Thurakkal, Manjeri",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.1197107,
+    "lon": 76.1129682,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-10-511",
+    "name": "Vazhaparapadi",
+    "district": "Malappuram",
+    "type": "AI_CAMERA",
+    "lat": 11.1083144,
+    "lon": 76.1216377,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-473",
+    "name": "Alanalloor",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 11.0070675,
+    "lon": 76.3508093,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-432",
+    "name": "Ayakkad",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.6135763,
+    "lon": 76.4738409,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-427",
+    "name": "Ayinampadam",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.5939572,
+    "lon": 76.5915195,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-437",
+    "name": "BEML(Menom para Rd)",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.794028,
+    "lon": 76.781087,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-450",
+    "name": "Chakkanthara",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.7696796,
+    "lon": 76.6397312,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-466",
+    "name": "Cherpalassery",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.8816349,
+    "lon": 76.318491,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-457",
+    "name": "Chuvanna gate",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.7859896,
+    "lon": 76.2610321,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-458",
+    "name": "Guruvayur road, Pattambi",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.7984675,
+    "lon": 76.1800418,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-442",
+    "name": "Kadumthuruthy",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.7390755,
+    "lon": 76.652642,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-470",
+    "name": "Kallanchola(Ponnamkode-Karakurishi Rd)",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.944476,
+    "lon": 76.514589,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-469",
+    "name": "Kanjirani(Kongad-Sreekrishnapuram Rd)",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.899751,
+    "lon": 76.530788,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-433",
+    "name": "Keezhachira",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.6323608,
+    "lon": 76.6939795,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-441",
+    "name": "Kinassery",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.73392,
+    "lon": 76.6544518,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-449",
+    "name": "Koduvayoor Rd, Kuzhalmantham",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.716079,
+    "lon": 76.603115,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-465",
+    "name": "Kongad",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.8602933,
+    "lon": 76.5079271,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-448",
+    "name": "Koottupatha, Marutha road",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.7675772,
+    "lon": 76.6944844,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-468",
+    "name": "Koppam Jn- Palakkad 100ft Rd",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.781601,
+    "lon": 76.659033,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-474",
+    "name": "Kottappalla",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 11.0605388,
+    "lon": 76.3481663,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-446",
+    "name": "Kottayi",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.7607219,
+    "lon": 76.5440993,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-444",
+    "name": "Kozhinjampara",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.743509,
+    "lon": 76.8307152,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-447",
+    "name": "Manapullikkavu",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.7609772,
+    "lon": 76.6650277,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-429",
+    "name": "Mangalam Bridge",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.5999831,
+    "lon": 76.4891563,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-462",
+    "name": "Mele Pattambi",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.8090125,
+    "lon": 76.1873015,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-453",
+    "name": "Mepparambu",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.7756283,
+    "lon": 76.6285494,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-459",
+    "name": "Mitranandapuram-Lakkidi",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.756351,
+    "lon": 76.436415,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-460",
+    "name": "Murikkumpatta",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.801699,
+    "lon": 76.4066844,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-440",
+    "name": "Nalleppilly",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.7273446,
+    "lon": 76.7806967,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-431",
+    "name": "Nedumani",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.6119022,
+    "lon": 76.7060531,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-472",
+    "name": "Nellipuzha(Mannarkad-Anakatti Rd)",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.99674,
+    "lon": 76.46945,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-456",
+    "name": "Nellukuthamkulam",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.67708,
+    "lon": 76.466931,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-09-451",
+    "name": "Ottappalam",
+    "district": "Palakkad",
+    "type": "LEGACY",
+    "lat": 10.7729315,
+    "lon": 76.3748194,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-438",
+    "name": "Paathikkal",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.732129,
+    "lon": 76.641843,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-439",
+    "name": "Panayoor",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.7136699,
+    "lon": 76.7340078,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-461",
+    "name": "Parali check Post",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.8018116,
+    "lon": 76.5528269,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-455",
+    "name": "Pathirippala",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.7803058,
+    "lon": 76.4764205,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-09-454",
+    "name": "Pathirippala(PVDS)",
+    "district": "Palakkad",
+    "type": "LEGACY",
+    "lat": 10.7795105,
+    "lon": 76.4743881,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-435",
+    "name": "Pazhayannur Road, Alathur",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.6484858,
+    "lon": 76.5363474,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-463",
+    "name": "Pirayiri",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.769897,
+    "lon": 76.617767,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-436",
+    "name": "Thathamangalam – Pallimukk",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.6826457,
+    "lon": 76.7001955,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-452",
+    "name": "Thenariparamb, Koduvayur-Thrippallur Rd",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.646504,
+    "lon": 76.568361,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-471",
+    "name": "Thenkara(Mannarkkad-Aanakatti Rd)",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.99853,
+    "lon": 76.470079,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-467",
+    "name": "Thiruvazhiyode",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.8947187,
+    "lon": 76.3881981,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-426",
+    "name": "Vadakkancheri",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.5898996,
+    "lon": 76.4804941,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-464",
+    "name": "Vallapuzha",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.8396571,
+    "lon": 76.2511565,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-428",
+    "name": "Valliyode",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.5974251,
+    "lon": 76.4992015,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-430",
+    "name": "Vattekkad",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.6108339,
+    "lon": 76.6752355,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-09-445",
+    "name": "Vavanoor",
+    "district": "Palakkad",
+    "type": "AI_CAMERA",
+    "lat": 10.7595898,
+    "lon": 76.1305389,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-158",
+    "name": "Aban Jn, Sabarimala road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.2654802,
+    "lon": 76.7901588,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-148",
+    "name": "Adoor Jn",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.1524744,
+    "lon": 76.7356439,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-150",
+    "name": "Anandapally Jn, Pathanamthitta road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.1763663,
+    "lon": 76.7415494,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-171",
+    "name": "Angadimukk, Ranni. Kozhancheri road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3827545,
+    "lon": 76.7793253,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-165",
+    "name": "Blockpady",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3619815,
+    "lon": 76.7769622,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-176",
+    "name": "Bypass road, Changanassery Road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.388379,
+    "lon": 76.5782097,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-180",
+    "name": "Chalappaly, Mallappally road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.4164549,
+    "lon": 76.7285495,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-178",
+    "name": "Chilanga Jn",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3919438,
+    "lon": 76.577804,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-160",
+    "name": "Chittar Jn, Thannithod road. Near bus stand",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3296127,
+    "lon": 76.9258555,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-185",
+    "name": "Chungapara Jn, Mallappally road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.451624,
+    "lon": 76.7455232,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-169",
+    "name": "Cross Jn, Thiruvalla",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3808886,
+    "lon": 76.5746856,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-159",
+    "name": "Elanthoor Jn, Kozhancheri road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3000101,
+    "lon": 76.7298612,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-144",
+    "name": "Enath, Adoor MC road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.0930627,
+    "lon": 76.753298,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-172",
+    "name": "Eraviperur, Thiruvalla road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3828929,
+    "lon": 76.6386073,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-147",
+    "name": "Ezhamkulam Jn, Adoor road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.1449214,
+    "lon": 76.7681462,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-149",
+    "name": "High school Jn, Adoor",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.1615392,
+    "lon": 76.7208395,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-170",
+    "name": "Idinjillam(Kavumbhagam Road)",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.408548,
+    "lon": 76.549922,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-174",
+    "name": "Ittiyappara, Ranni",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3849077,
+    "lon": 76.7837393,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-143",
+    "name": "Kadampanad Jn, Eanath road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.0919576,
+    "lon": 76.6865217,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-145",
+    "name": "Kalanjoor Jn, Elamannoor - Paadam road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.1203337,
+    "lon": 76.851057,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-152",
+    "name": "Konni, Pathanapuram road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.2218772,
+    "lon": 76.8509457,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-161",
+    "name": "Kozhanchery. Thiruvalla road. Near bridge",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3371442,
+    "lon": 76.7062382,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-183",
+    "name": "Kunnanthanam Jn, Mallappally road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.434784,
+    "lon": 76.6120628,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-163",
+    "name": "Kuttoor, Thiruvalla MCroad",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.357776,
+    "lon": 76.5890153,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-184",
+    "name": "Mallapally, Thiruvalla road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.4439491,
+    "lon": 76.6511758,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-181",
+    "name": "Mandamaruthi Jn, Ponkunnam road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.4214295,
+    "lon": 76.7975895,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-154",
+    "name": "MC road, Kulanada",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.2424841,
+    "lon": 76.6723683,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-186",
+    "name": "Nedungadappally, Changanassery road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.4627189,
+    "lon": 76.6380813,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-146",
+    "name": "Nellimuttilpadi Jn, Sasthamkotta road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.1396588,
+    "lon": 76.733111,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-155",
+    "name": "Omallur, Puthenpeedika, Pathanamthitta road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.2544153,
+    "lon": 76.7619544,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-151",
+    "name": "Pandalam Medical mission Jn",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.216957,
+    "lon": 76.6811076,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-153",
+    "name": "Pandalam, Kaippattoor road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.2236659,
+    "lon": 76.6831853,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-157",
+    "name": "Parumala Church Junction",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.326112,
+    "lon": 76.53661,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-156",
+    "name": "Pathanamthitta Stadium Jn",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.2612751,
+    "lon": 76.7820679,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-168",
+    "name": "Perumbuzha, Ranni, Pathanamthitta road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3794648,
+    "lon": 76.7796609,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-166",
+    "name": "Perunad Market Jn,",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3674906,
+    "lon": 76.8494115,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-179",
+    "name": "Perunthuruthi, Thiruvalla - Changanassery road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.4064875,
+    "lon": 76.5597525,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-167",
+    "name": "Podiyadi - Nedumbaram, Ambalapuzha (Edathua) - Thiruvalla road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3679941,
+    "lon": 76.5353681,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-173",
+    "name": "Thadiyoor, Thiruvalla road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3830391,
+    "lon": 76.7069443,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-175",
+    "name": "Thottabhagam, Thiruvalla road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3858409,
+    "lon": 76.6107784,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-162",
+    "name": "Vadasserikkara, Chittar road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3372718,
+    "lon": 76.8272158,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-164",
+    "name": "Valanjavattom, Kavumbhagam - Mavelikkara road -",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3587364,
+    "lon": 76.5415486,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-182",
+    "name": "Vechoochira, Mannadisala Navodaya school road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.4317538,
+    "lon": 76.851907,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-03-177",
+    "name": "Vennikkulam, Thiruvalla road",
+    "district": "Pathanamthitta",
+    "type": "AI_CAMERA",
+    "lat": 9.3903968,
+    "lon": 76.6529766,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-32",
+    "name": "AKG center",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5004062,
+    "lon": 76.9461896,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-81",
+    "name": "Alamcode Jn",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.72152,
+    "lon": 76.8128895,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-26",
+    "name": "All saints",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4946185,
+    "lon": 76.9098068,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-27",
+    "name": "All saints_2",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4949548,
+    "lon": 76.9094313,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-01-55",
+    "name": "Ambalamukk",
+    "district": "Thiruvananthapuram",
+    "type": "LEGACY",
+    "lat": 8.5297424,
+    "lon": 76.9609495,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-7",
+    "name": "Balaramapuram_1",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4263583,
+    "lon": 77.038985,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-8",
+    "name": "Balaramapuram_2",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4271586,
+    "lon": 77.0395764,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-SVDS-01-58",
+    "name": "Bypass near UST Global",
+    "district": "Thiruvananthapuram",
+    "type": "SPEED",
+    "lat": 8.5377974,
+    "lon": 76.879188,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-SVDS-01-36",
+    "name": "Chakka bypass",
+    "district": "Thiruvananthapuram",
+    "type": "SPEED",
+    "lat": 8.5021486,
+    "lon": 76.9127634,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-20",
+    "name": "East fort stretch",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.485964,
+    "lon": 76.9478151,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-39",
+    "name": "Edapazhanji Bridge",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5045791,
+    "lon": 76.9705438,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-15",
+    "name": "Eenjakkal_1",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4805714,
+    "lon": 76.935144,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-16",
+    "name": "Eenjakkal_2",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4807817,
+    "lon": 76.9359144,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-01-31",
+    "name": "Holy Angels Convent road",
+    "district": "Thiruvananthapuram",
+    "type": "LEGACY",
+    "lat": 8.4980147,
+    "lon": 76.942862,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-80",
+    "name": "Kacherinada, Attingal Jn",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.6981355,
+    "lon": 76.8136267,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-23",
+    "name": "Kaithamukk",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4895629,
+    "lon": 76.9401949,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-90",
+    "name": "Kallambalam, Kilimanoor road",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.7964798,
+    "lon": 76.7688777,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-53",
+    "name": "Kallikkaad",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5294323,
+    "lon": 77.1232054,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-82",
+    "name": "Karet",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.7273407,
+    "lon": 76.8983141,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-40",
+    "name": "Kattakada_1",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5060175,
+    "lon": 77.079171,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-41",
+    "name": "Kattakada_2",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5074106,
+    "lon": 77.0869781,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-38",
+    "name": "Kattakada_3",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5023271,
+    "lon": 77.0718469,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-87",
+    "name": "Kilimanoor",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.7681143,
+    "lon": 76.8851514,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-18",
+    "name": "Killipalam",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4815023,
+    "lon": 76.9582123,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-17",
+    "name": "Killipalam, near PRS hopspital",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4813394,
+    "lon": 76.9595876,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-01-45",
+    "name": "KIMS Hopspital Jn, Venpalavattam",
+    "district": "Thiruvananthapuram",
+    "type": "LEGACY",
+    "lat": 8.5131922,
+    "lon": 76.9105451,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-79",
+    "name": "Kizhakkenalumukk, Attingal",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.6951859,
+    "lon": 76.817494,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-62",
+    "name": "Kottamughal_1",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5521029,
+    "lon": 76.9423557,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-63",
+    "name": "Kottamughal_2",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5522066,
+    "lon": 76.9426095,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-50",
+    "name": "Kottamukk,Aakkulam",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5230868,
+    "lon": 76.9122663,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-3",
+    "name": "Kovalam Jn",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.3998494,
+    "lon": 76.980877,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-11",
+    "name": "Kumarichantha",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4516364,
+    "lon": 76.9470077,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-43",
+    "name": "Kundamankadavu_1",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.509155,
+    "lon": 77.0048124,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-42",
+    "name": "Kundamankadavu_2",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5088349,
+    "lon": 77.0033788,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-22",
+    "name": "Malayinkeezh",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4875062,
+    "lon": 77.0364776,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-78",
+    "name": "Mama Moonnumukku, Attingal",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.6883583,
+    "lon": 76.8238267,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-14",
+    "name": "Manacaud Jn",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4719437,
+    "lon": 76.9481288,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-33",
+    "name": "Mangattukadav",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5004297,
+    "lon": 77.0062457,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-64",
+    "name": "Mannanthala, Pothencode road",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5607153,
+    "lon": 76.9434491,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-76",
+    "name": "MC road, Venjaramood",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.6712494,
+    "lon": 76.9114421,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-01-24",
+    "name": "MG Road",
+    "district": "Thiruvananthapuram",
+    "type": "LEGACY",
+    "lat": 8.4902162,
+    "lon": 76.9473004,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-88",
+    "name": "Navaikulam_2",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.7961101,
+    "lon": 76.7691311,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-71",
+    "name": "Nedumangad, Peroorkada road",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.6006022,
+    "lon": 76.9959209,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-74",
+    "name": "Nedumangadu",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.614673,
+    "lon": 76.9977609,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-75",
+    "name": "Nedumangadu Vembayam road",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.6161716,
+    "lon": 76.9898788,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-72",
+    "name": "Nedumangadu, Kulavikkonam",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.6015071,
+    "lon": 77.0076317,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-73",
+    "name": "Nedumangadu, Ponmudi road",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.6078024,
+    "lon": 77.0054544,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-60",
+    "name": "Nettayam",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5437866,
+    "lon": 76.9876427,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-5",
+    "name": "Neyyattinkara_1",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4080435,
+    "lon": 77.0792108,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-4",
+    "name": "Neyyattinkara_2",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4078907,
+    "lon": 77.0794932,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-01-37",
+    "name": "Palayam",
+    "district": "Thiruvananthapuram",
+    "type": "LEGACY",
+    "lat": 8.5021106,
+    "lon": 76.9500882,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-35",
+    "name": "Palayam, near AKG center",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5006575,
+    "lon": 76.9462828,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-9",
+    "name": "Pallichal Jn",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4431159,
+    "lon": 77.0173221,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-2",
+    "name": "Pambukala",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.3254417,
+    "lon": 77.0641614,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-1",
+    "name": "Parassala",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.3150151,
+    "lon": 77.1287226,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-66",
+    "name": "Paravankunnu Jn.",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5678039,
+    "lon": 76.8733965,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-49",
+    "name": "Pattom",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5230483,
+    "lon": 76.9407198,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-01-52",
+    "name": "Pattom(PVDS)",
+    "district": "Thiruvananthapuram",
+    "type": "LEGACY",
+    "lat": 8.5260842,
+    "lon": 76.9389343,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-28",
+    "name": "Pettah",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4952048,
+    "lon": 76.9275781,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-25",
+    "name": "Poojapura",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4910375,
+    "lon": 76.9738924,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-56",
+    "name": "Poovachal",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5347751,
+    "lon": 77.0867638,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-19",
+    "name": "Power house road",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4849944,
+    "lon": 76.952989,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-51",
+    "name": "Pulimood Jn, Vattiyoorkav",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5235036,
+    "lon": 76.9862784,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-57",
+    "name": "Puliyarakonam",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5354007,
+    "lon": 77.0161863,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-21",
+    "name": "Thambanoor",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4870139,
+    "lon": 76.9521384,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-77",
+    "name": "Thandrampoyka",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.6871302,
+    "lon": 76.9067379,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-10",
+    "name": "Thiruvallom",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4431921,
+    "lon": 76.9524799,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-6",
+    "name": "Thozhukkal",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4167193,
+    "lon": 77.0803191,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-54",
+    "name": "Ulloor",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.529678,
+    "lon": 76.9326316,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-86",
+    "name": "Varkala road, Kallambalam",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.7618969,
+    "lon": 76.7877894,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-84",
+    "name": "Varkala Sivagiri roundabout_2",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.7320087,
+    "lon": 76.7316126,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-85",
+    "name": "Varkala, railway station road",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.7494784,
+    "lon": 76.7143884,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-70",
+    "name": "Vattappara",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5930096,
+    "lon": 76.9514364,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-69",
+    "name": "Vattappara_1",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5928899,
+    "lon": 76.9525046,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-61",
+    "name": "Vazhayila, To Nedumangadu",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5450854,
+    "lon": 76.9727058,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-59",
+    "name": "Vazhayila, To Peroorkada",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5426433,
+    "lon": 76.9711209,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-34",
+    "name": "Vazhuthacaud, WC jn",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5004554,
+    "lon": 76.9582906,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-44",
+    "name": "Veli",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5123626,
+    "lon": 76.8908583,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-13",
+    "name": "Vellayani Jn_2",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4590994,
+    "lon": 76.9974916,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-47",
+    "name": "Venpalavattam, Poonthi road",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5141757,
+    "lon": 76.9136729,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-68",
+    "name": "Vettroad, Pothencode road",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5844392,
+    "lon": 76.8704745,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-67",
+    "name": "Vettroad, towards Pothencode",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5824067,
+    "lon": 76.8638977,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-29",
+    "name": "Vettukadu",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.4965309,
+    "lon": 76.8987359,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-01-48",
+    "name": "Vilappilsala",
+    "district": "Thiruvananthapuram",
+    "type": "AI_CAMERA",
+    "lat": 8.5218664,
+    "lon": 77.0346773,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-419",
+    "name": "Aakkikavu - Perumbilavu",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.6932856,
+    "lon": 76.0916377,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-396",
+    "name": "Ancherichira",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.5047405,
+    "lon": 76.2468127,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-393",
+    "name": "Arimbur",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.4976855,
+    "lon": 76.1517522,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-412",
+    "name": "Athani bypass(Thrissur-Ottapalam road)",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.6201171,
+    "lon": 76.2170267,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-420",
+    "name": "Chelakkara(Vazhakod-Alathur road)",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.6956359,
+    "lon": 76.3314065,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-424",
+    "name": "Cheruthuruthy",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.7490788,
+    "lon": 76.2747445,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-395",
+    "name": "Chettupuzha Bridge",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.4988487,
+    "lon": 76.1642427,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-401",
+    "name": "Chettuva M E S center junction",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.5243291,
+    "lon": 76.0499402,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-413",
+    "name": "Choondal",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.6304921,
+    "lon": 76.0883223,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-415",
+    "name": "Chowannur",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.6546989,
+    "lon": 76.0801941,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-08-400",
+    "name": "Civil line road 2",
+    "district": "Thrissur",
+    "type": "LEGACY",
+    "lat": 10.5218476,
+    "lon": 76.1993201,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-385",
+    "name": "Edathirinji-Irinjalakuda",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.3408397,
+    "lon": 76.2032026,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-08-387",
+    "name": "Irinjalakuda",
+    "district": "Thrissur",
+    "type": "LEGACY",
+    "lat": 10.3470689,
+    "lon": 76.2123822,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-422",
+    "name": "Kadavaloor",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.7182252,
+    "lon": 76.0725787,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-403",
+    "name": "Kalathode",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.5265446,
+    "lon": 76.2535695,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-379",
+    "name": "Karupadanna(Konathkunn)",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.2755239,
+    "lon": 76.2102196,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-414",
+    "name": "Kunnamkulam",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.6463695,
+    "lon": 76.0658423,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-394",
+    "name": "Kuriyachira",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.4983722,
+    "lon": 76.2283705,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-378",
+    "name": "Maala",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.2405629,
+    "lon": 76.2714994,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-409",
+    "name": "Manathala, Chavakkad",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.5881476,
+    "lon": 76.0157987,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-381",
+    "name": "Mathilakam",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.293174,
+    "lon": 76.1608167,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-380",
+    "name": "Mathilmoola",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.2814399,
+    "lon": 76.1707596,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-375",
+    "name": "Methala (Actual Location Arakulam)",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.2125041,
+    "lon": 76.197451,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-411",
+    "name": "Mulamkunnathukaavu(Killannur)",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.59963,
+    "lon": 76.2106117,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-421",
+    "name": "Mulloorkara, Aattoor",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.7084414,
+    "lon": 76.280292,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-397",
+    "name": "Nadathara 2",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.5133372,
+    "lon": 76.258434,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-398",
+    "name": "Nadathara NH",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.5138647,
+    "lon": 76.2583522,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-399",
+    "name": "Nellikkunn",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.5139115,
+    "lon": 76.243587,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-377",
+    "name": "North nada-Kodungalloor",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.2284536,
+    "lon": 76.1983165,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-08-405",
+    "name": "Patturaikkal",
+    "district": "Thrissur",
+    "type": "LEGACY",
+    "lat": 10.5366233,
+    "lon": 76.2118746,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-418",
+    "name": "PazhayannurVazhakkod-Alathur road",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.6857094,
+    "lon": 76.4182702,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-407",
+    "name": "Peringavu, Viyyur",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.5482799,
+    "lon": 76.2120063,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-08-404",
+    "name": "Poonkunnam",
+    "district": "Thrissur",
+    "type": "LEGACY",
+    "lat": 10.5330967,
+    "lon": 76.2019504,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-417",
+    "name": "Porkulam",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.680856,
+    "lon": 76.0705114,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-406",
+    "name": "Puzhakkal",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.5438947,
+    "lon": 76.1819512,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-402",
+    "name": "Round West, Thrissur",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.5248233,
+    "lon": 76.212008,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-386",
+    "name": "RS road-Irinjalakuda(Don bosco view road)",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.3436783,
+    "lon": 76.22512,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-388",
+    "name": "SN Nagar-Irinjalakuda",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.357114,
+    "lon": 76.218667,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-425",
+    "name": "Thalasseri, Aranattukara",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.7507917,
+    "lon": 76.2115867,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-391",
+    "name": "Thalikulam",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.4399724,
+    "lon": 76.0951395,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-423",
+    "name": "Thiruvilwamala(Pazhayannoor-Lakkidi road)",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.73031,
+    "lon": 76.4270601,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-08-382",
+    "name": "Thriprayar Temple Gate",
+    "district": "Thrissur",
+    "type": "LEGACY",
+    "lat": 10.414214,
+    "lon": 76.113296,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-410",
+    "name": "Thykkad, Guruvayur",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.5986412,
+    "lon": 76.0530009,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-376",
+    "name": "Ubazar-Eriyad",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.2281954,
+    "lon": 76.1745057,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-392",
+    "name": "Vadanappalli-Puthukulangara",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.4619204,
+    "lon": 76.0839318,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-389",
+    "name": "Valappad",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.3966952,
+    "lon": 76.1157298,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-374",
+    "name": "Valiyapanikan Thuruth",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.1968118,
+    "lon": 76.2006519,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-416",
+    "name": "Vellarakkad",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.6773816,
+    "lon": 76.120344,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-08-408",
+    "name": "Vimala college",
+    "district": "Thrissur",
+    "type": "AI_CAMERA",
+    "lat": 10.5521781,
+    "lon": 76.2267159,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-592",
+    "name": "Ambalavayal",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.6232818,
+    "lon": 76.2109881,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-588",
+    "name": "Chithragiri, Vaduvanchal",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.5542364,
+    "lon": 76.2238312,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-593",
+    "name": "Kainatti",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.634705,
+    "lon": 76.0885379,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-597",
+    "name": "Kaippanchery",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.6636712,
+    "lon": 76.268158,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-591",
+    "name": "Kalpetta",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.6075182,
+    "lon": 76.0834226,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-599",
+    "name": "Kambalakkad",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.6699978,
+    "lon": 76.0793567,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-602",
+    "name": "Kambalakkad, Pallimukku",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.6837834,
+    "lon": 76.076995,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-605",
+    "name": "Karimbummal, Panamaram",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.7316431,
+    "lon": 76.0733438,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-604",
+    "name": "Kenichira",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.7237687,
+    "lon": 76.1508707,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-598",
+    "name": "Kottakunnu, Sulthan Bathery",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.6683653,
+    "lon": 76.2693808,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-600",
+    "name": "KSRTC Dipo",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.6726939,
+    "lon": 76.258953,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-587",
+    "name": "Lakkidi",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.5178294,
+    "lon": 76.021165,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-12-596",
+    "name": "Meenangadi",
+    "district": "Wayanad",
+    "type": "LEGACY",
+    "lat": 11.6601972,
+    "lon": 76.163571,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-590",
+    "name": "Meppadi",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.562278,
+    "lon": 76.125484,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-594",
+    "name": "Muttil",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.641189,
+    "lon": 76.1074008,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-608",
+    "name": "Nadavayal",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.7391906,
+    "lon": 76.1209416,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-603",
+    "name": "Padinjarathara",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.6840637,
+    "lon": 75.9745167,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-601",
+    "name": "Padinjarathara 2",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.6736457,
+    "lon": 75.971324,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-PVDS-12-609",
+    "name": "Panamaram",
+    "district": "Wayanad",
+    "type": "LEGACY",
+    "lat": 11.7392826,
+    "lon": 76.0727474,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-610",
+    "name": "Panamaram bridge",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.741347,
+    "lon": 76.072054,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-611",
+    "name": "Payode, Manthavady",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.7909933,
+    "lon": 76.0020105,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-606",
+    "name": "Pazhanchana, Vellamunda",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.731847,
+    "lon": 75.9515856,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-595",
+    "name": "Sulthan Bathery",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.658445,
+    "lon": 76.2475233,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-612",
+    "name": "Thalassery road, Manthavady",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.8131417,
+    "lon": 75.9946528,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-607",
+    "name": "Tharuvana",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.7380279,
+    "lon": 75.9780724,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-589",
+    "name": "Vaduvanchal",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.5598742,
+    "lon": 76.2242664,
+    "speedLimitKmh": null,
+    "isActive": true
+  },
+  {
+    "id": "KL-KEL-KMVD-50-AICS-12-613",
+    "name": "Vayalkarara, Kattikulam",
+    "district": "Wayanad",
+    "type": "AI_CAMERA",
+    "lat": 11.8421972,
+    "lon": 76.057265,
+    "speedLimitKmh": null,
+    "isActive": true
+  }
+]

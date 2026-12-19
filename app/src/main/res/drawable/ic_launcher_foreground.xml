@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer subtle instrument ring (safe zone r=27 around 54,54) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,27 A27,27 0 1,0 54,81 A27,27 0 1,0 54,27 Z"
+        android:strokeWidth="1.6"
+        android:strokeColor="#38F2EFEA" />
+
+    <!-- Middle precision ring (r=18) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,36 A18,18 0 1,0 54,72 A18,18 0 1,0 54,36 Z"
+        android:strokeWidth="1.4"
+        android:strokeColor="#2CF2EFEA" />
+
+    <!-- Inner ring (r=9) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,45 A9,9 0 1,0 54,63 A9,9 0 1,0 54,45 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#24F2EFEA" />
+
+    <!-- Forward ±25° terracotta radar cone fill -->
+    <path
+        android:fillColor="#47D46A4C"
+        android:pathData="M54,54 L42.59,29.53 A27,27 0 0,1 65.41,29.53 Z" />
+
+    <!-- Forward ±25° cone crisp top arc -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M42.59,29.53 A27,27 0 0,1 65.41,29.53"
+        android:strokeWidth="3.0"
+        android:strokeColor="#D46A4C"
+        android:strokeLineCap="round" />
+
+    <!-- Forward cone side guide lines -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,54 L42.59,29.53"
+        android:strokeWidth="1.6"
+        android:strokeColor="#B3D46A4C"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,54 L65.41,29.53"
+        android:strokeWidth="1.6"
+        android:strokeColor="#B3D46A4C"
+        android:strokeLineCap="round" />
+
+    <!-- Subtle cardinal tick marks (East, South, West) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M78,54 L82,54 M26,54 L30,54 M54,78 L54,82"
+        android:strokeWidth="1.8"
+        android:strokeColor="#809E9890"
+        android:strokeLineCap="round" />
+
+    <!-- Center crisp alabaster beacon ring + terracotta core -->
+    <path
+        android:fillColor="#F2EFEA"
+        android:pathData="M54,48 A6,6 0 1,0 54,60 A6,6 0 1,0 54,48 Z" />
+    <path
+        android:fillColor="#D46A4C"
+        android:pathData="M54,50.5 A3.5,3.5 0 1,0 54,57.5 A3.5,3.5 0 1,0 54,50.5 Z" />
+</vector>
