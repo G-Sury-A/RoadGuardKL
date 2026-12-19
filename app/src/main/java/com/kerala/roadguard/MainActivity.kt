@@ -13,6 +13,8 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -23,6 +25,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.core.content.ContextCompat
@@ -36,6 +39,7 @@ import com.kerala.roadguard.service.RadarForegroundService
 import com.kerala.roadguard.ui.DashboardScreen
 import com.kerala.roadguard.ui.DashboardUiState
 import com.kerala.roadguard.ui.components.CameraActionSheet
+import com.kerala.roadguard.ui.components.LaunchExperienceOverlay
 import com.kerala.roadguard.ui.components.LocationPermissionSheet
 import com.kerala.roadguard.ui.components.SettingsBottomSheet
 import com.kerala.roadguard.ui.components.UpdateAvailableSheet
@@ -73,6 +77,11 @@ class MainActivity : ComponentActivity() {
                 )
 
                 var cameraCount by remember { mutableIntStateOf(0) }
+                var initialSkipped by remember { mutableIntStateOf(0) }
+                var initialSaved by remember { mutableIntStateOf(0) }
+                var introDataReady by remember { mutableStateOf(false) }
+                var showLaunchOverlay by remember { mutableStateOf(true) }
+                var dashboardRevealActive by remember { mutableStateOf(false) }
                 var hasFineLocation by remember { mutableStateOf(checkFineLocation()) }
                 var hasBackgroundLocation by remember { mutableStateOf(checkBackgroundLocation()) }
                 var showSettingsSheet by remember { mutableStateOf(false) }
@@ -106,7 +115,11 @@ class MainActivity : ComponentActivity() {
 
                 LaunchedEffect(Unit) {
                     container.radarRepository.seedIfNeeded()
+                    val (skippedSnap, savedSnap) = container.radarRepository.getInitialTotals()
                     cameraCount = container.radarRepository.getCameraCount()
+                    initialSkipped = skippedSnap
+                    initialSaved = savedSnap
+                    introDataReady = true
                     // Silent background check against GitHub Releases (no-op if offline or no release yet).
                     val result = container.appUpdateManager.checkForUpdate()
                     if (result is UpdateCheckResult.UpdateAvailable) {
@@ -217,35 +230,49 @@ class MainActivity : ComponentActivity() {
                     }
                 }
 
-                DashboardScreen(
-                    state = DashboardUiState(
-                        totalSavedInr = totalSaved,
-                        totalCamerasSkipped = totalSkipped,
-                        todayCamerasSkipped = todaySkipped,
-                        monthSavedInr = monthSaved,
-                        mostPassedCamera = mostPassed,
-                        recentPasses = recentPasses,
-                        radarState = radarState,
-                        cameraDatasetCount = cameraCount,
-                        hasFineLocation = hasFineLocation,
-                        hasBackgroundLocation = hasBackgroundLocation
-                    ),
-                    snackbarHostState = snackbarHostState,
-                    onToggleArmed = ::handleArmToggle,
-                    onToggleMute = {
-                        if (radarState.isArmed) {
-                            RadarForegroundService.toggleMute(this@MainActivity)
-                        } else {
-                            val nextMuted = container.radarEngine.toggleMuted()
-                            scope.launch {
-                                container.radarPreferences.setMuted(nextMuted)
+                Box(modifier = Modifier.fillMaxSize()) {
+                    DashboardScreen(
+                        state = DashboardUiState(
+                            totalSavedInr = totalSaved,
+                            totalCamerasSkipped = totalSkipped,
+                            todayCamerasSkipped = todaySkipped,
+                            monthSavedInr = monthSaved,
+                            mostPassedCamera = mostPassed,
+                            recentPasses = recentPasses,
+                            radarState = radarState,
+                            cameraDatasetCount = cameraCount,
+                            hasFineLocation = hasFineLocation,
+                            hasBackgroundLocation = hasBackgroundLocation
+                        ),
+                        revealActive = dashboardRevealActive,
+                        snackbarHostState = snackbarHostState,
+                        onToggleArmed = ::handleArmToggle,
+                        onToggleMute = {
+                            if (radarState.isArmed) {
+                                RadarForegroundService.toggleMute(this@MainActivity)
+                            } else {
+                                val nextMuted = container.radarEngine.toggleMuted()
+                                scope.launch {
+                                    container.radarPreferences.setMuted(nextMuted)
+                                }
                             }
-                        }
-                    },
-                    onOpenSettings = { showSettingsSheet = true },
-                    onOpenPermissionSheet = { showPermissionSheet = true },
-                    onSelectPass = { selectedPass = it }
-                )
+                        },
+                        onOpenSettings = { showSettingsSheet = true },
+                        onOpenPermissionSheet = { showPermissionSheet = true },
+                        onSelectPass = { selectedPass = it }
+                    )
+
+                    if (showLaunchOverlay) {
+                        LaunchExperienceOverlay(
+                            totalCamerasSkipped = if (introDataReady) maxOf(initialSkipped, totalSkipped) else 0,
+                            totalSavedInr = if (introDataReady) maxOf(initialSaved, totalSaved) else 0,
+                            indexedCameraCount = cameraCount,
+                            dataReady = introDataReady,
+                            onRevealDashboard = { dashboardRevealActive = true },
+                            onFinished = { showLaunchOverlay = false }
+                        )
+                    }
+                }
 
                 if (showSettingsSheet) {
                     SettingsBottomSheet(

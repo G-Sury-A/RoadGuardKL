@@ -2,6 +2,11 @@ package com.kerala.roadguard.ui
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.expandVertically
 import androidx.compose.animation.fadeIn
@@ -10,8 +15,9 @@ import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -29,6 +35,7 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -50,10 +57,16 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.text.SpanStyle
@@ -64,12 +77,19 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.animation.core.animateFloatAsState
 import com.kerala.roadguard.data.local.PassLogEntity
 import com.kerala.roadguard.radar.RadarUiState
 import com.kerala.roadguard.ui.components.InstrumentCard
 import com.kerala.roadguard.ui.components.PulsingStatusDot
 import com.kerala.roadguard.ui.components.RadarRingVignette
 import com.kerala.roadguard.ui.components.SpeedArcGauge
+import com.kerala.roadguard.ui.motion.RoadGuardMotion
+import com.kerala.roadguard.ui.motion.RollingHeroCurrencyText
+import com.kerala.roadguard.ui.motion.SavingsMilestoneBar
+import com.kerala.roadguard.ui.motion.StaggeredEntrance
+import com.kerala.roadguard.ui.motion.pressScaleClickable
+import com.kerala.roadguard.ui.motion.rememberRollingInt
 import com.kerala.roadguard.ui.theme.RoadGuardColors
 
 data class DashboardUiState(
@@ -88,6 +108,7 @@ data class DashboardUiState(
 @Composable
 fun DashboardScreen(
     state: DashboardUiState,
+    revealActive: Boolean,
     snackbarHostState: SnackbarHostState,
     onToggleArmed: () -> Unit,
     onToggleMute: () -> Unit,
@@ -96,6 +117,18 @@ fun DashboardScreen(
     onSelectPass: (PassLogEntity) -> Unit
 ) {
     val haptics = LocalHapticFeedback.current
+    val listState = rememberLazyListState()
+
+    // Smoothly focus/settle the Hero Savings Card when transitioning from the launch overlay
+    LaunchedEffect(revealActive) {
+        if (revealActive && listState.firstVisibleItemIndex > 0) {
+            listState.animateScrollToItem(0)
+        }
+    }
+
+    val isProximityHot = state.radarState.isArmed &&
+        state.radarState.nearestCameraAhead != null &&
+        (state.radarState.distanceMeters ?: Double.MAX_VALUE) <= 400.0
 
     Scaffold(
         modifier = Modifier.fillMaxSize(),
@@ -103,6 +136,7 @@ fun DashboardScreen(
         snackbarHost = { SnackbarHost(hostState = snackbarHostState) }
     ) { innerPadding ->
         LazyColumn(
+            state = listState,
             modifier = Modifier
                 .fillMaxSize()
                 .statusBarsPadding()
@@ -117,45 +151,58 @@ fun DashboardScreen(
         ) {
             // 1. Minimal instrument top bar
             item(key = "header") {
-                DashboardHeader(
-                    isArmed = state.radarState.isArmed,
-                    onOpenSettings = onOpenSettings
-                )
+                StaggeredEntrance(visible = revealActive, delayMillis = 0, offsetYPx = 24f) {
+                    DashboardHeader(
+                        isArmed = state.radarState.isArmed,
+                        onOpenSettings = onOpenSettings
+                    )
+                }
             }
 
             // 2. Non-nagging permission nudge only when fine or background location isn't ready
             if (!state.hasFineLocation || !state.hasBackgroundLocation) {
                 item(key = "permission_banner") {
-                    PermissionStatusBanner(
-                        hasFineLocation = state.hasFineLocation,
-                        onClick = onOpenPermissionSheet
+                    StaggeredEntrance(visible = revealActive, delayMillis = 55, offsetYPx = 28f) {
+                        PermissionStatusBanner(
+                            hasFineLocation = state.hasFineLocation,
+                            onClick = onOpenPermissionSheet
+                        )
+                    }
+                }
+            }
+
+            // 3. Hero Savings Card with rolling ₹ money counter, milestone bar & tactile Arm/Standby control
+            item(key = "hero") {
+                StaggeredEntrance(visible = revealActive, delayMillis = 90, offsetYPx = 46f) {
+                    HeroSavingsCard(
+                        totalSavedInr = state.totalSavedInr,
+                        totalCamerasSkipped = state.totalCamerasSkipped,
+                        isArmed = state.radarState.isArmed,
+                        isProximityHot = isProximityHot,
+                        cameraDatasetCount = state.cameraDatasetCount,
+                        revealActive = revealActive,
+                        onCountComplete = {
+                            haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                        },
+                        onToggleArmed = {
+                            haptics.performHapticFeedback(HapticFeedbackType.LongPress)
+                            onToggleArmed()
+                        }
                     )
                 }
             }
 
-            // 3. Hero Savings Card with tactile Arm/Standby control
-            item(key = "hero") {
-                HeroSavingsCard(
-                    totalSavedInr = state.totalSavedInr,
-                    totalCamerasSkipped = state.totalCamerasSkipped,
-                    isArmed = state.radarState.isArmed,
-                    cameraDatasetCount = state.cameraDatasetCount,
-                    onToggleArmed = {
-                        haptics.performHapticFeedback(HapticFeedbackType.LongPress)
-                        onToggleArmed()
-                    }
-                )
-            }
-
-            // 4. Live Telemetry Strip (visible only when Armed)
+            // 4. Live Telemetry Strip (animated in when Armed)
             item(key = "telemetry") {
                 AnimatedVisibility(
                     visible = state.radarState.isArmed,
-                    enter = fadeIn(tween(220)) + expandVertically(tween(260)),
+                    enter = fadeIn(tween(260, easing = RoadGuardMotion.ExpoOut)) +
+                        expandVertically(tween(300, easing = RoadGuardMotion.ExpoOut)),
                     exit = fadeOut(tween(180)) + shrinkVertically(tween(220))
                 ) {
                     LiveTelemetryStrip(
                         radarState = state.radarState,
+                        isProximityHot = isProximityHot,
                         onToggleMute = {
                             haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                             onToggleMute()
@@ -164,35 +211,40 @@ fun DashboardScreen(
                 }
             }
 
-            // 5. Stats Bento Grid
+            // 5. Stats Bento Grid with rolling counters
             item(key = "bento") {
-                StatsBentoGrid(
-                    todayCamerasSkipped = state.todayCamerasSkipped,
-                    monthSavedInr = state.monthSavedInr,
-                    mostPassedCamera = state.mostPassedCamera
-                )
+                StaggeredEntrance(visible = revealActive, delayMillis = 175, offsetYPx = 40f) {
+                    StatsBentoGrid(
+                        todayCamerasSkipped = state.todayCamerasSkipped,
+                        monthSavedInr = state.monthSavedInr,
+                        mostPassedCamera = state.mostPassedCamera,
+                        revealActive = revealActive
+                    )
+                }
             }
 
             // 6. Recent Passes Header
             item(key = "recent_header") {
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(start = 4.dp, end = 4.dp, top = 10.dp, bottom = 2.dp),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Text(
-                        text = "RECENT PASSES",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = RoadGuardColors.Stone
-                    )
-                    if (state.recentPasses.isNotEmpty()) {
+                StaggeredEntrance(visible = revealActive, delayMillis = 250, offsetYPx = 24f) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(start = 4.dp, end = 4.dp, top = 10.dp, bottom = 2.dp),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
                         Text(
-                            text = "Tap row to flag",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = RoadGuardColors.StoneMuted
+                            text = "RECENT PASSES",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = RoadGuardColors.Stone
                         )
+                        if (state.recentPasses.isNotEmpty()) {
+                            Text(
+                                text = "Tap row to flag",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = RoadGuardColors.StoneMuted
+                            )
+                        }
                     }
                 }
             }
@@ -200,7 +252,9 @@ fun DashboardScreen(
             // 7. Recent Passes List or Calm Empty State
             if (state.recentPasses.isEmpty()) {
                 item(key = "empty_passes") {
-                    EmptyPassesCard(isArmed = state.radarState.isArmed)
+                    StaggeredEntrance(visible = revealActive, delayMillis = 300, offsetYPx = 32f) {
+                        EmptyPassesCard(isArmed = state.radarState.isArmed)
+                    }
                 }
             } else {
                 itemsIndexed(
@@ -215,22 +269,29 @@ fun DashboardScreen(
                         bottomStart = if (isLast) 20.dp else 0.dp,
                         bottomEnd = if (isLast) 20.dp else 0.dp
                     )
-                    Surface(
-                        color = RoadGuardColors.Smoked,
-                        shape = shape,
-                        modifier = Modifier.fillMaxWidth()
+                    StaggeredEntrance(
+                        visible = revealActive,
+                        delayMillis = (290 + index * 45).coerceAtMost(560),
+                        offsetYPx = 26f,
+                        modifier = Modifier.animateItem()
                     ) {
-                        Column {
-                            PassLogRow(
-                                pass = pass,
-                                onClick = { onSelectPass(pass) }
-                            )
-                            if (!isLast) {
-                                HorizontalDivider(
-                                    modifier = Modifier.padding(start = 64.dp, end = 16.dp),
-                                    thickness = 0.5.dp,
-                                    color = RoadGuardColors.Divider
+                        Surface(
+                            color = RoadGuardColors.Smoked,
+                            shape = shape,
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Column {
+                                PassLogRow(
+                                    pass = pass,
+                                    onClick = { onSelectPass(pass) }
                                 )
+                                if (!isLast) {
+                                    HorizontalDivider(
+                                        modifier = Modifier.padding(start = 64.dp, end = 16.dp),
+                                        thickness = 0.5.dp,
+                                        color = RoadGuardColors.Divider
+                                    )
+                                }
                             }
                         }
                     }
@@ -287,7 +348,7 @@ private fun DashboardHeader(
                 border = BorderStroke(
                     width = 1.dp,
                     color = if (isArmed) {
-                        RoadGuardColors.Terracotta.copy(alpha = 0.35f)
+                        RoadGuardColors.Terracotta.copy(alpha = 0.38f)
                     } else {
                         RoadGuardColors.Hairline
                     }
@@ -337,7 +398,7 @@ private fun PermissionStatusBanner(
         },
         modifier = Modifier
             .fillMaxWidth()
-            .clickable(onClick = onClick)
+            .pressScaleClickable(pressedScale = 0.98f, onClick = onClick)
     ) {
         Row(
             modifier = Modifier
@@ -379,32 +440,65 @@ private fun HeroSavingsCard(
     totalSavedInr: Int,
     totalCamerasSkipped: Int,
     isArmed: Boolean,
+    isProximityHot: Boolean,
     cameraDatasetCount: Int,
+    revealActive: Boolean,
+    onCountComplete: () -> Unit,
     onToggleArmed: () -> Unit
 ) {
     val toggleBg by animateColorAsState(
         targetValue = if (isArmed) RoadGuardColors.Terracotta else RoadGuardColors.SmokedElevated,
-        animationSpec = tween(220),
+        animationSpec = tween(260, easing = RoadGuardMotion.ExpoOut),
         label = "toggle_bg"
     )
     val toggleBorder by animateColorAsState(
         targetValue = if (isArmed) RoadGuardColors.Terracotta else RoadGuardColors.HairlineStrong,
-        animationSpec = tween(220),
+        animationSpec = tween(260, easing = RoadGuardMotion.ExpoOut),
         label = "toggle_border"
+    )
+
+    // Subtle sweeping sheen while Armed
+    val shimmerTransition = rememberInfiniteTransition(label = "arm_sheen")
+    val sheenOffset by shimmerTransition.animateFloat(
+        initialValue = -0.4f,
+        targetValue = 1.4f,
+        animationSpec = infiniteRepeatable(
+            animation = tween(durationMillis = 3200, easing = LinearEasing),
+            repeatMode = RepeatMode.Restart
+        ),
+        label = "sheen_offset"
+    )
+
+    val skippedPillScale by animateFloatAsState(
+        targetValue = if (revealActive) 1f else 0.85f,
+        animationSpec = RoadGuardMotion.BouncePillSpring,
+        label = "pill_scale"
+    )
+    val rolledSkipped = rememberRollingInt(
+        target = totalCamerasSkipped,
+        active = revealActive,
+        durationMillis = 750,
+        delayMillis = 120
     )
 
     InstrumentCard(
         cornerRadius = 24.dp,
+        borderColor = if (isProximityHot) {
+            RoadGuardColors.Terracotta.copy(alpha = 0.45f)
+        } else {
+            RoadGuardColors.Hairline
+        },
         modifier = Modifier.fillMaxWidth()
     ) {
-        // Subtle ambient instrument radar ring anchored right
+        // Ambient instrument radar ring anchored top-right (energizes on proximity)
         RadarRingVignette(
             isArmed = isArmed,
+            isProximityHot = isProximityHot,
             showCone = true,
             modifier = Modifier
                 .align(Alignment.TopEnd)
                 .offset(x = 34.dp, y = (-26).dp)
-                .size(176.dp)
+                .size(182.dp)
         )
 
         Column(
@@ -425,10 +519,14 @@ private fun HeroSavingsCard(
                 Surface(
                     shape = RoundedCornerShape(50),
                     color = RoadGuardColors.RecessedWell,
-                    border = BorderStroke(1.dp, RoadGuardColors.Hairline)
+                    border = BorderStroke(1.dp, RoadGuardColors.Hairline),
+                    modifier = Modifier.graphicsLayer {
+                        scaleX = skippedPillScale
+                        scaleY = skippedPillScale
+                    }
                 ) {
                     Text(
-                        text = "$totalCamerasSkipped ${if (totalCamerasSkipped == 1) "Camera" else "Cameras"} Skipped",
+                        text = "$rolledSkipped ${if (totalCamerasSkipped == 1) "Camera" else "Cameras"} Skipped",
                         style = MaterialTheme.typography.bodySmall.copy(
                             fontFeatureSettings = "tnum",
                             fontSize = 11.sp
@@ -441,30 +539,11 @@ private fun HeroSavingsCard(
 
             Spacer(modifier = Modifier.height(10.dp))
 
-            // Hero ₹ figure with half-scale muted currency symbol & tabular numerals
-            Text(
-                text = buildAnnotatedString {
-                    withStyle(
-                        SpanStyle(
-                            color = RoadGuardColors.Stone,
-                            fontSize = 26.sp,
-                            fontWeight = FontWeight.Normal
-                        )
-                    ) {
-                        append("₹ ")
-                    }
-                    withStyle(
-                        SpanStyle(
-                            color = RoadGuardColors.Alabaster,
-                            fontSize = 50.sp,
-                            fontWeight = FontWeight.Medium,
-                            fontFeatureSettings = "tnum"
-                        )
-                    ) {
-                        append(DashboardFormatter.formatInrNumber(totalSavedInr))
-                    }
-                },
-                lineHeight = 54.sp
+            // Mechanical rolling ₹ Total Saved hero figure
+            RollingHeroCurrencyText(
+                targetInr = totalSavedInr,
+                revealActive = revealActive,
+                onCountComplete = onCountComplete
             )
 
             Text(
@@ -478,9 +557,25 @@ private fun HeroSavingsCard(
                 modifier = Modifier.padding(top = 4.dp)
             )
 
-            Spacer(modifier = Modifier.height(22.dp))
+            Spacer(modifier = Modifier.height(18.dp))
 
-            // Primary tactile Radar Armed / Standby button (single terracotta focal tile)
+            // Restraint hairline milestone progress toward next ₹5,000
+            SavingsMilestoneBar(
+                totalSavedInr = totalSavedInr,
+                revealActive = revealActive
+            )
+
+            Spacer(modifier = Modifier.height(18.dp))
+
+            // Tactile primary Radar Armed / Standby button with spring press & ambient armed sheen
+            val interactionSource = remember { MutableInteractionSource() }
+            val isPressed by interactionSource.collectIsPressedAsState()
+            val buttonScale by animateFloatAsState(
+                targetValue = if (isPressed) 0.965f else 1f,
+                animationSpec = RoadGuardMotion.TactileSpring,
+                label = "arm_btn_scale"
+            )
+
             Surface(
                 shape = RoundedCornerShape(16.dp),
                 color = toggleBg,
@@ -488,44 +583,71 @@ private fun HeroSavingsCard(
                 modifier = Modifier
                     .fillMaxWidth()
                     .height(54.dp)
+                    .graphicsLayer {
+                        scaleX = buttonScale
+                        scaleY = buttonScale
+                    }
                     .clip(RoundedCornerShape(16.dp))
-                    .clickable(onClick = onToggleArmed)
+                    .combinedClickable(
+                        interactionSource = interactionSource,
+                        indication = null,
+                        onClick = onToggleArmed
+                    )
             ) {
-                Row(
-                    modifier = Modifier
-                        .fillMaxSize()
-                        .padding(horizontal = 18.dp),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Icon(
-                            imageVector = if (isArmed) Icons.Rounded.Radar else Icons.Rounded.Shield,
-                            contentDescription = null,
-                            tint = RoadGuardColors.Alabaster,
-                            modifier = Modifier.size(20.dp)
-                        )
-                        Spacer(modifier = Modifier.width(10.dp))
-                        Text(
-                            text = if (isArmed) "Radar Armed" else "Standby — Tap to Arm",
-                            style = MaterialTheme.typography.titleMedium.copy(
-                                fontWeight = FontWeight.SemiBold
-                            ),
-                            color = RoadGuardColors.Alabaster
+                Box(modifier = Modifier.fillMaxSize()) {
+                    if (isArmed) {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .background(
+                                    Brush.linearGradient(
+                                        colors = listOf(
+                                            Color.Transparent,
+                                            Color.White.copy(alpha = 0.14f),
+                                            Color.Transparent
+                                        ),
+                                        start = Offset(sheenOffset * 900f - 220f, 0f),
+                                        end = Offset(sheenOffset * 900f, 180f)
+                                    )
+                                )
                         )
                     }
-                    Text(
-                        text = if (isArmed) "DISARM" else "ARM",
-                        style = MaterialTheme.typography.labelSmall.copy(
-                            fontSize = 10.sp,
-                            letterSpacing = 1.2.sp
-                        ),
-                        color = if (isArmed) {
-                            RoadGuardColors.Alabaster.copy(alpha = 0.85f)
-                        } else {
-                            RoadGuardColors.Stone
+                    Row(
+                        modifier = Modifier
+                            .fillMaxSize()
+                            .padding(horizontal = 18.dp),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Icon(
+                                imageVector = if (isArmed) Icons.Rounded.Radar else Icons.Rounded.Shield,
+                                contentDescription = null,
+                                tint = RoadGuardColors.Alabaster,
+                                modifier = Modifier.size(20.dp)
+                            )
+                            Spacer(modifier = Modifier.width(10.dp))
+                            Text(
+                                text = if (isArmed) "Radar Armed" else "Standby — Tap to Arm",
+                                style = MaterialTheme.typography.titleMedium.copy(
+                                    fontWeight = FontWeight.SemiBold
+                                ),
+                                color = RoadGuardColors.Alabaster
+                            )
                         }
-                    )
+                        Text(
+                            text = if (isArmed) "DISARM" else "ARM",
+                            style = MaterialTheme.typography.labelSmall.copy(
+                                fontSize = 10.sp,
+                                letterSpacing = 1.2.sp
+                            ),
+                            color = if (isArmed) {
+                                RoadGuardColors.Alabaster.copy(alpha = 0.88f)
+                            } else {
+                                RoadGuardColors.Stone
+                            }
+                        )
+                    }
                 }
             }
         }
@@ -535,11 +657,22 @@ private fun HeroSavingsCard(
 @Composable
 private fun LiveTelemetryStrip(
     radarState: RadarUiState,
+    isProximityHot: Boolean,
     onToggleMute: () -> Unit
 ) {
+    val borderColor by animateColorAsState(
+        targetValue = if (isProximityHot) {
+            RoadGuardColors.Terracotta.copy(alpha = 0.65f)
+        } else {
+            RoadGuardColors.Terracotta.copy(alpha = 0.28f)
+        },
+        animationSpec = tween(250),
+        label = "telemetry_border"
+    )
+
     InstrumentCard(
         cornerRadius = 20.dp,
-        borderColor = RoadGuardColors.Terracotta.copy(alpha = 0.28f),
+        borderColor = borderColor,
         modifier = Modifier.fillMaxWidth()
     ) {
         Row(
@@ -548,7 +681,7 @@ private fun LiveTelemetryStrip(
                 .padding(horizontal = 14.dp, vertical = 12.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            // Compact radial speed arc gauge
+            // Smooth spring radial speed arc gauge
             Box(
                 modifier = Modifier.size(58.dp),
                 contentAlignment = Alignment.Center
@@ -579,9 +712,9 @@ private fun LiveTelemetryStrip(
 
             Column(modifier = Modifier.weight(1f)) {
                 Text(
-                    text = "AHEAD IN CONE",
+                    text = if (isProximityHot) "CAMERA APPROACHING" else "AHEAD IN CONE",
                     style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp),
-                    color = RoadGuardColors.Stone
+                    color = if (isProximityHot) RoadGuardColors.Terracotta else RoadGuardColors.Stone
                 )
                 Spacer(modifier = Modifier.height(2.dp))
                 val nearest = radarState.nearestCameraAhead
@@ -609,7 +742,7 @@ private fun LiveTelemetryStrip(
 
             Spacer(modifier = Modifier.width(8.dp))
 
-            // Quick Mute / Unmute toggle button
+            // Quick Mute / Unmute toggle with tactile spring
             Surface(
                 shape = CircleShape,
                 color = if (radarState.isMuted) RoadGuardColors.TerracottaTint else RoadGuardColors.RecessedWell,
@@ -623,8 +756,7 @@ private fun LiveTelemetryStrip(
                 ),
                 modifier = Modifier
                     .size(42.dp)
-                    .clip(CircleShape)
-                    .clickable(onClick = onToggleMute)
+                    .pressScaleClickable(pressedScale = 0.90f, onClick = onToggleMute)
             ) {
                 Box(contentAlignment = Alignment.Center) {
                     Icon(
@@ -647,8 +779,22 @@ private fun LiveTelemetryStrip(
 private fun StatsBentoGrid(
     todayCamerasSkipped: Int,
     monthSavedInr: Int,
-    mostPassedCamera: String?
+    mostPassedCamera: String?,
+    revealActive: Boolean
 ) {
+    val rolledToday = rememberRollingInt(
+        target = todayCamerasSkipped,
+        active = revealActive,
+        durationMillis = 720,
+        delayMillis = 200
+    )
+    val rolledMonth = rememberRollingInt(
+        target = monthSavedInr,
+        active = revealActive,
+        durationMillis = 920,
+        delayMillis = 240
+    )
+
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Row(
             modifier = Modifier.fillMaxWidth(),
@@ -675,7 +821,7 @@ private fun StatsBentoGrid(
                                     fontFeatureSettings = "tnum"
                                 )
                             ) {
-                                append(todayCamerasSkipped.toString())
+                                append(rolledToday.toString())
                             }
                             withStyle(
                                 SpanStyle(
@@ -719,7 +865,7 @@ private fun StatsBentoGrid(
                                     fontFeatureSettings = "tnum"
                                 )
                             ) {
-                                append(DashboardFormatter.formatInrNumber(monthSavedInr))
+                                append(DashboardFormatter.formatInrNumber(rolledMonth))
                             }
                         },
                         maxLines = 1,
@@ -777,10 +923,24 @@ private fun PassLogRow(
     onClick: () -> Unit
 ) {
     val haptics = LocalHapticFeedback.current
+    val interactionSource = remember { MutableInteractionSource() }
+    val isPressed by interactionSource.collectIsPressedAsState()
+    val scale by animateFloatAsState(
+        targetValue = if (isPressed) 0.98f else 1f,
+        animationSpec = RoadGuardMotion.TactileSpring,
+        label = "pass_row_scale"
+    )
+
     Row(
         modifier = Modifier
             .fillMaxWidth()
+            .graphicsLayer {
+                scaleX = scale
+                scaleY = scale
+            }
             .combinedClickable(
+                interactionSource = interactionSource,
+                indication = null,
                 onClick = onClick,
                 onLongClick = {
                     haptics.performHapticFeedback(HapticFeedbackType.LongPress)

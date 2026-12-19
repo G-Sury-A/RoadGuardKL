@@ -13,8 +13,14 @@ interface PassLogDao {
     @Query("SELECT COALESCE(SUM(savedInr), 0) FROM pass_logs")
     fun observeTotalSavedInr(): Flow<Int>
 
+    @Query("SELECT COALESCE(SUM(savedInr), 0) FROM pass_logs")
+    suspend fun getTotalSavedInr(): Int
+
     @Query("SELECT COUNT(*) FROM pass_logs")
     fun observeTotalCount(): Flow<Int>
+
+    @Query("SELECT COUNT(*) FROM pass_logs")
+    suspend fun getTotalCount(): Int
 
     @Query("SELECT COUNT(*) FROM pass_logs WHERE passedAtEpochMs >= :sinceEpochMs")
     fun observeCountSince(sinceEpochMs: Long): Flow<Int>

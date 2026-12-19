@@ -226,7 +226,11 @@ private class FakePassLogDao : PassLogDao {
 
     override fun observeTotalSavedInr(): Flow<Int> = rows.map { list -> list.sumOf { it.savedInr } }
 
+    override suspend fun getTotalSavedInr(): Int = rows.value.sumOf { it.savedInr }
+
     override fun observeTotalCount(): Flow<Int> = rows.map { it.size }
+
+    override suspend fun getTotalCount(): Int = rows.value.size
 
     override fun observeCountSince(sinceEpochMs: Long): Flow<Int> =
         rows.map { list -> list.count { it.passedAtEpochMs >= sinceEpochMs } }

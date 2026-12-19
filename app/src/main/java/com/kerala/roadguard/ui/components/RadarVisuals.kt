@@ -3,9 +3,12 @@ package com.kerala.roadguard.ui.components
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
@@ -116,14 +119,16 @@ fun RadarRingVignette(
     isArmed: Boolean,
     modifier: Modifier = Modifier,
     showCone: Boolean = true,
+    isProximityHot: Boolean = false,
     accentColor: Color = RoadGuardColors.Terracotta
 ) {
     val transition = rememberInfiniteTransition(label = "radar_ring")
+    val pulseDuration = if (isProximityHot) 1400 else 2800
     val sweep by transition.animateFloat(
         initialValue = 0f,
         targetValue = 1f,
         animationSpec = infiniteRepeatable(
-            animation = tween(durationMillis = 2800, easing = LinearEasing),
+            animation = tween(durationMillis = pulseDuration, easing = LinearEasing),
             repeatMode = RepeatMode.Restart
         ),
         label = "radar_sweep"
@@ -194,12 +199,12 @@ fun RadarRingVignette(
         // Expanding radar wave while armed
         if (isArmed) {
             val pulseRadius = radiusMax * (0.12f + sweep * 0.80f)
-            val pulseAlpha = (1f - sweep) * 0.35f
+            val pulseAlpha = (1f - sweep) * (if (isProximityHot) 0.58f else 0.35f)
             drawCircle(
                 color = accentColor.copy(alpha = pulseAlpha),
                 radius = pulseRadius,
                 center = center,
-                style = Stroke(width = 1.5.dp.toPx())
+                style = Stroke(width = if (isProximityHot) 2.2.dp.toPx() else 1.5.dp.toPx())
             )
         }
 
@@ -221,7 +226,15 @@ fun SpeedArcGauge(
     modifier: Modifier = Modifier,
     maxSpeedKmh: Float = 120f
 ) {
-    val progress = (speedKmh / maxSpeedKmh).coerceIn(0f, 1f)
+    val targetProgress = (speedKmh / maxSpeedKmh).coerceIn(0f, 1f)
+    val animatedProgress by animateFloatAsState(
+        targetValue = targetProgress,
+        animationSpec = spring(
+            dampingRatio = 0.78f,
+            stiffness = Spring.StiffnessLow
+        ),
+        label = "speed_arc_progress"
+    )
     Canvas(modifier = modifier) {
         val strokeWidth = 4.dp.toPx()
         val inset = strokeWidth / 2f
@@ -238,11 +251,11 @@ fun SpeedArcGauge(
             style = Stroke(width = strokeWidth, cap = StrokeCap.Round)
         )
 
-        if (progress > 0f) {
+        if (animatedProgress > 0f) {
             drawArc(
                 color = RoadGuardColors.Terracotta,
                 startAngle = 150f,
-                sweepAngle = 240f * progress,
+                sweepAngle = 240f * animatedProgress,
                 useCenter = false,
                 topLeft = topLeft,
                 size = arcSize,

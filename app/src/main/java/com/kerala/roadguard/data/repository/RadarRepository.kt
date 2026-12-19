@@ -51,6 +51,10 @@ class RadarRepository(
 
     suspend fun getCameraCount(): Int = cameraDao.count()
 
+    suspend fun getInitialTotals(): Pair<Int, Int> {
+        return passLogDao.getTotalCount() to passLogDao.getTotalSavedInr()
+    }
+
     suspend fun markCameraInactive(cameraId: String) {
         cameraDao.markInactive(cameraId)
     }
