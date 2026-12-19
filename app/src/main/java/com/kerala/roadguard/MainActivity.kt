@@ -46,11 +46,26 @@ import com.kerala.roadguard.ui.components.UpdateAvailableSheet
 import com.kerala.roadguard.ui.theme.RoadGuardTheme
 import com.kerala.roadguard.update.AppUpdateInfo
 import com.kerala.roadguard.update.UpdateCheckResult
+import com.kerala.roadguard.update.UpdateNotificationWorker
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
+    private var openUpdateTrigger by mutableIntStateOf(0)
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        if (intent.getBooleanExtra(UpdateNotificationWorker.EXTRA_OPEN_UPDATE, false)) {
+            openUpdateTrigger++
+        }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        val launchedFromUpdateNotification = intent?.getBooleanExtra(
+            UpdateNotificationWorker.EXTRA_OPEN_UPDATE,
+            false
+        ) == true
         val basaltArgb = Color(0xFF121110).toArgb()
         enableEdgeToEdge(
             statusBarStyle = SystemBarStyle.dark(basaltArgb),
@@ -80,8 +95,8 @@ class MainActivity : ComponentActivity() {
                 var initialSkipped by remember { mutableIntStateOf(0) }
                 var initialSaved by remember { mutableIntStateOf(0) }
                 var introDataReady by remember { mutableStateOf(false) }
-                var showLaunchOverlay by remember { mutableStateOf(true) }
-                var dashboardRevealActive by remember { mutableStateOf(false) }
+                var showLaunchOverlay by remember { mutableStateOf(!launchedFromUpdateNotification) }
+                var dashboardRevealActive by remember { mutableStateOf(launchedFromUpdateNotification) }
                 var hasFineLocation by remember { mutableStateOf(checkFineLocation()) }
                 var hasBackgroundLocation by remember { mutableStateOf(checkBackgroundLocation()) }
                 var showSettingsSheet by remember { mutableStateOf(false) }
@@ -124,6 +139,15 @@ class MainActivity : ComponentActivity() {
                     val result = container.appUpdateManager.checkForUpdate()
                     if (result is UpdateCheckResult.UpdateAvailable) {
                         availableUpdate = result.info
+                    }
+                }
+
+                LaunchedEffect(openUpdateTrigger) {
+                    if (openUpdateTrigger > 0) {
+                        val result = container.appUpdateManager.checkForUpdate()
+                        if (result is UpdateCheckResult.UpdateAvailable) {
+                            availableUpdate = result.info
+                        }
                     }
                 }
 
@@ -299,6 +323,24 @@ class MainActivity : ComponentActivity() {
                         onOpenLocationSetup = {
                             showSettingsSheet = false
                             showPermissionSheet = true
+                        },
+                        onToggleUpdateNotifications = { enabled ->
+                            scope.launch {
+                                container.radarPreferences.setUpdateNotificationsEnabled(enabled)
+                            }
+                            if (enabled) {
+                                UpdateNotificationWorker.schedule(this@MainActivity)
+                                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+                                    ContextCompat.checkSelfPermission(
+                                        this@MainActivity,
+                                        Manifest.permission.POST_NOTIFICATIONS
+                                    ) != PackageManager.PERMISSION_GRANTED
+                                ) {
+                                    notificationLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                                }
+                            } else {
+                                UpdateNotificationWorker.cancel(this@MainActivity)
+                            }
                         },
                         onCheckForUpdate = ::checkForUpdateManually,
                         onDismiss = { showSettingsSheet = false }

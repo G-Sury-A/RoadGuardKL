@@ -22,6 +22,7 @@ import androidx.compose.material.icons.rounded.ChevronRight
 import androidx.compose.material.icons.rounded.DirectionsCar
 import androidx.compose.material.icons.rounded.LocationOff
 import androidx.compose.material.icons.rounded.MyLocation
+import androidx.compose.material.icons.rounded.NotificationsActive
 import androidx.compose.material.icons.rounded.SystemUpdate
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -79,6 +80,7 @@ fun SettingsBottomSheet(
     onToggleAutoArm: (Boolean) -> Unit,
     onPreviewVoice: () -> Unit,
     onOpenLocationSetup: () -> Unit,
+    onToggleUpdateNotifications: (Boolean) -> Unit,
     onCheckForUpdate: () -> Unit,
     onDismiss: () -> Unit
 ) {
@@ -273,6 +275,50 @@ fun SettingsBottomSheet(
                             contentDescription = null,
                             tint = RoadGuardColors.StoneMuted,
                             modifier = Modifier.size(18.dp)
+                        )
+                    }
+
+                    HorizontalDivider(
+                        modifier = Modifier.padding(horizontal = 16.dp),
+                        thickness = 0.5.dp,
+                        color = RoadGuardColors.Divider
+                    )
+
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 16.dp, vertical = 12.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.NotificationsActive,
+                            contentDescription = null,
+                            tint = RoadGuardColors.Stone,
+                            modifier = Modifier.size(20.dp)
+                        )
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "Update notifications",
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = RoadGuardColors.Alabaster
+                            )
+                            Text(
+                                text = "Checks over data & Wi-Fi · manual download",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = RoadGuardColors.StoneMuted
+                            )
+                        }
+                        Switch(
+                            checked = settings.updateNotificationsEnabled,
+                            onCheckedChange = onToggleUpdateNotifications,
+                            colors = SwitchDefaults.colors(
+                                checkedThumbColor = RoadGuardColors.Alabaster,
+                                checkedTrackColor = RoadGuardColors.Terracotta,
+                                uncheckedThumbColor = RoadGuardColors.Stone,
+                                uncheckedTrackColor = RoadGuardColors.SmokedElevated,
+                                uncheckedBorderColor = RoadGuardColors.HairlineStrong
+                            )
                         )
                     }
 
@@ -710,6 +756,13 @@ fun UpdateAvailableSheet(
                     text = "Allow RoadGuard KL to install updates once in Android Settings, then tap Install.",
                     style = MaterialTheme.typography.bodySmall,
                     color = RoadGuardColors.Terracotta
+                )
+            } else {
+                Spacer(modifier = Modifier.height(12.dp))
+                Text(
+                    text = "Downloads only when you tap below (works over mobile data or Wi-Fi).",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = RoadGuardColors.StoneMuted
                 )
             }
 

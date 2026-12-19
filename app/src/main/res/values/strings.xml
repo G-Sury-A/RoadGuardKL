@@ -7,4 +7,6 @@
     <string name="notification_action_mute">Mute</string>
     <string name="notification_action_unmute">Unmute</string>
     <string name="notification_action_disarm">Disarm</string>
+    <string name="notification_updates_channel_name">App Updates</string>
+    <string name="notification_updates_channel_description">Alerts when a new RoadGuard KL update is ready to download manually over mobile data or Wi-Fi.</string>
 </resources>

@@ -15,8 +15,8 @@ android {
         applicationId = "com.kerala.roadguard"
         minSdk = 26
         targetSdk = 36
-        versionCode = 2
-        versionName = "1.0.1"
+        versionCode = 3
+        versionName = "1.0.2"
 
         buildConfigField("String", "GITHUB_REPO", "\"G-Sury-A/RoadGuardKL\"")
 
@@ -106,6 +106,7 @@ dependencies {
 
     implementation(libs.androidx.car.app)
     implementation(libs.androidx.car.app.projected)
+    implementation(libs.androidx.work.runtime.ktx)
 
     implementation(libs.play.services.location)
 
