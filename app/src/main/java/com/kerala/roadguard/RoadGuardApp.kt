@@ -2,7 +2,7 @@ package com.kerala.roadguard
 
 import android.app.Application
 import com.kerala.roadguard.di.AppContainer
-import com.kerala.roadguard.update.UpdateNotificationWorker
+import com.kerala.roadguard.update.UpdateNotificationScheduler
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
@@ -18,7 +18,7 @@ class RoadGuardApp : Application() {
             container.radarRepository.seedIfNeeded()
             val settings = container.radarPreferences.settings.first()
             if (settings.updateNotificationsEnabled) {
-                UpdateNotificationWorker.schedule(this@RoadGuardApp)
+                UpdateNotificationScheduler.schedule(this@RoadGuardApp)
             }
         }
     }

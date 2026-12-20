@@ -131,7 +131,7 @@ class UpdateNotificationWorker(
     companion object {
         const val WORK_NAME = "roadguard_update_check"
         const val CHANNEL_ID = "roadguard_updates_channel"
-        const val EXTRA_OPEN_UPDATE = "com.kerala.roadguard.extra.OPEN_UPDATE"
+        const val EXTRA_OPEN_UPDATE = UpdateConstants.EXTRA_OPEN_UPDATE
 
         private const val NOTIFICATION_ID = 2002
         private const val REQ_OPEN_UPDATE = 20

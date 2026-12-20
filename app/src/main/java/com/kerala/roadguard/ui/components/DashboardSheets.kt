@@ -48,6 +48,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.kerala.roadguard.BuildConfig
 import com.kerala.roadguard.data.local.PassLogEntity
 import com.kerala.roadguard.data.preferences.RadarSettings
 import com.kerala.roadguard.radar.AlertRadiusMode
@@ -278,48 +279,50 @@ fun SettingsBottomSheet(
                         )
                     }
 
-                    HorizontalDivider(
-                        modifier = Modifier.padding(horizontal = 16.dp),
-                        thickness = 0.5.dp,
-                        color = RoadGuardColors.Divider
-                    )
-
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(horizontal = 16.dp, vertical = 12.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Icon(
-                            imageVector = Icons.Rounded.NotificationsActive,
-                            contentDescription = null,
-                            tint = RoadGuardColors.Stone,
-                            modifier = Modifier.size(20.dp)
+                    if (BuildConfig.SUPPORTS_OTA_NOTIFICATIONS) {
+                        HorizontalDivider(
+                            modifier = Modifier.padding(horizontal = 16.dp),
+                            thickness = 0.5.dp,
+                            color = RoadGuardColors.Divider
                         )
-                        Spacer(modifier = Modifier.width(12.dp))
-                        Column(modifier = Modifier.weight(1f)) {
-                            Text(
-                                text = "Update notifications",
-                                style = MaterialTheme.typography.bodyMedium,
-                                color = RoadGuardColors.Alabaster
+
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(horizontal = 16.dp, vertical = 12.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.NotificationsActive,
+                                contentDescription = null,
+                                tint = RoadGuardColors.Stone,
+                                modifier = Modifier.size(20.dp)
                             )
-                            Text(
-                                text = "Checks over data & Wi-Fi · manual download",
-                                style = MaterialTheme.typography.bodySmall,
-                                color = RoadGuardColors.StoneMuted
+                            Spacer(modifier = Modifier.width(12.dp))
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = "Update notifications",
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = RoadGuardColors.Alabaster
+                                )
+                                Text(
+                                    text = "Checks over data & Wi-Fi · manual download",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = RoadGuardColors.StoneMuted
+                                )
+                            }
+                            Switch(
+                                checked = settings.updateNotificationsEnabled,
+                                onCheckedChange = onToggleUpdateNotifications,
+                                colors = SwitchDefaults.colors(
+                                    checkedThumbColor = RoadGuardColors.Alabaster,
+                                    checkedTrackColor = RoadGuardColors.Terracotta,
+                                    uncheckedThumbColor = RoadGuardColors.Stone,
+                                    uncheckedTrackColor = RoadGuardColors.SmokedElevated,
+                                    uncheckedBorderColor = RoadGuardColors.HairlineStrong
+                                )
                             )
                         }
-                        Switch(
-                            checked = settings.updateNotificationsEnabled,
-                            onCheckedChange = onToggleUpdateNotifications,
-                            colors = SwitchDefaults.colors(
-                                checkedThumbColor = RoadGuardColors.Alabaster,
-                                checkedTrackColor = RoadGuardColors.Terracotta,
-                                uncheckedThumbColor = RoadGuardColors.Stone,
-                                uncheckedTrackColor = RoadGuardColors.SmokedElevated,
-                                uncheckedBorderColor = RoadGuardColors.HairlineStrong
-                            )
-                        )
                     }
 
                     HorizontalDivider(
@@ -482,11 +485,11 @@ fun LocationPermissionSheet(
             Text(
                 text = when {
                     needsForeground ->
-                        "RoadGuard KL checks your heading against Kerala MVD cameras completely offline inside a ±25° forward cone. No location data leaves your phone."
+                        "RoadGuard KL collects location data on-device to enable offline Kerala MVD camera awareness alerts and pass logs, even when the app is closed or not in use (including alongside Google Maps and Android Auto). Your location never leaves your phone."
                     needsBackground ->
-                        "Choose \"Allow all the time\" so voice alerts keep firing alongside Google Maps, while the screen sleeps, or when Android Auto connects automatically."
+                        "RoadGuard KL collects location data in the background to keep offline camera awareness alerts active even when the app is closed or not in use — while Google Maps is on screen, the display is off, or Android Auto connects. Choose \"Allow all the time\" to enable this. Your location never leaves your phone."
                     else ->
-                        "Precise and background location are enabled. RoadGuard KL is ready to run quietly alongside Google Maps."
+                        "Precise and background location are enabled. RoadGuard KL runs offline alongside Google Maps and Android Auto."
                 },
                 style = MaterialTheme.typography.bodyMedium,
                 color = RoadGuardColors.Stone,
@@ -750,14 +753,14 @@ fun UpdateAvailableSheet(
                     ),
                     color = RoadGuardColors.StoneMuted
                 )
-            } else if (needsInstallPermission) {
+            } else if (needsInstallPermission && !BuildConfig.IS_PLAY_DISTRIBUTION) {
                 Spacer(modifier = Modifier.height(14.dp))
                 Text(
                     text = "Allow RoadGuard KL to install updates once in Android Settings, then tap Install.",
                     style = MaterialTheme.typography.bodySmall,
                     color = RoadGuardColors.Terracotta
                 )
-            } else {
+            } else if (!BuildConfig.IS_PLAY_DISTRIBUTION) {
                 Spacer(modifier = Modifier.height(12.dp))
                 Text(
                     text = "Downloads only when you tap below (works over mobile data or Wi-Fi).",
@@ -782,6 +785,7 @@ fun UpdateAvailableSheet(
                 Text(
                     text = when {
                         isDownloading -> "Downloading…"
+                        BuildConfig.IS_PLAY_DISTRIBUTION -> "Update on Google Play"
                         needsInstallPermission -> "Allow Install Source"
                         else -> "Download & Install"
                     },

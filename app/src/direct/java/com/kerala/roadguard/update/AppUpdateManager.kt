@@ -1,5 +1,6 @@
 package com.kerala.roadguard.update
 
+import android.app.Activity
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -14,8 +15,9 @@ import java.net.HttpURLConnection
 import java.net.URL
 
 /**
- * Checks GitHub Releases for newer APKs, downloads over HTTPS into app cache,
- * and hands off to the Android package installer without USB debugging.
+ * Direct-distribution updater backed by GitHub Releases.
+ * Checks releases/latest, downloads the signed APK over HTTPS, and hands off
+ * to Android's package installer without USB debugging.
  */
 class AppUpdateManager(
     context: Context,
@@ -137,6 +139,9 @@ class AppUpdateManager(
         }
         activityContext.startActivity(intent)
     }
+
+    @Suppress("UNUSED_PARAMETER")
+    fun startPlayUpdate(activity: Activity): Boolean = false
 
     companion object {
         private const val UPDATES_DIR = "updates"

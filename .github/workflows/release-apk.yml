@@ -1,4 +1,4 @@
-name: Build & Publish OTA APK
+name: Build & Publish OTA APK + Play AAB
 
 on:
   push:
@@ -41,21 +41,37 @@ jobs:
           echo "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/roadguard-release.jks"
           echo "SIGNING_STORE_FILE=$RUNNER_TEMP/roadguard-release.jks" >> "$GITHUB_ENV"
 
-      - name: Run unit tests & build signed release APK
+      - name: Run unit tests, build Direct OTA APK & Play Store AAB
         env:
           SIGNING_STORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           SIGNING_KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           SIGNING_KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
-          ./gradlew testDebugUnitTest :app:assembleRelease --no-daemon
+          ./gradlew testDirectDebugUnitTest testPlayDebugUnitTest :app:assembleDirectRelease :app:bundlePlayRelease --no-daemon
 
-      - name: Stage versioned APK
+      - name: Verify Play manifest excludes REQUEST_INSTALL_PACKAGES
+        run: |
+          MANIFEST="app/build/intermediates/merged_manifests/playRelease/processPlayReleaseManifest/AndroidManifest.xml"
+          if grep -q "REQUEST_INSTALL_PACKAGES" "$MANIFEST"; then
+            echo "ERROR: Play manifest must not contain REQUEST_INSTALL_PACKAGES" >&2
+            exit 1
+          fi
+          echo "OK: Play manifest is free of REQUEST_INSTALL_PACKAGES"
+
+      - name: Stage versioned artifacts
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk "dist/roadguard-kl-${GITHUB_REF_NAME}-release.apk"
+          cp app/build/outputs/apk/direct/release/app-direct-release.apk "dist/roadguard-kl-${GITHUB_REF_NAME}-release.apk"
+          cp app/build/outputs/bundle/playRelease/app-play-release.aab "dist/roadguard-kl-${GITHUB_REF_NAME}-play.aab"
           ls -lh dist/
 
-      - name: Upload APK to GitHub Release
+      - name: Upload Play AAB as workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: roadguard-kl-${{ github.ref_name }}-play-aab
+          path: dist/roadguard-kl-${{ github.ref_name }}-play.aab
+
+      - name: Upload Direct OTA APK to GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           files: dist/roadguard-kl-${{ github.ref_name }}-release.apk

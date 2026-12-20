@@ -46,7 +46,8 @@ import com.kerala.roadguard.ui.components.UpdateAvailableSheet
 import com.kerala.roadguard.ui.theme.RoadGuardTheme
 import com.kerala.roadguard.update.AppUpdateInfo
 import com.kerala.roadguard.update.UpdateCheckResult
-import com.kerala.roadguard.update.UpdateNotificationWorker
+import com.kerala.roadguard.update.UpdateConstants
+import com.kerala.roadguard.update.UpdateNotificationScheduler
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
@@ -55,7 +56,7 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
-        if (intent.getBooleanExtra(UpdateNotificationWorker.EXTRA_OPEN_UPDATE, false)) {
+        if (intent.getBooleanExtra(UpdateConstants.EXTRA_OPEN_UPDATE, false)) {
             openUpdateTrigger++
         }
     }
@@ -63,7 +64,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val launchedFromUpdateNotification = intent?.getBooleanExtra(
-            UpdateNotificationWorker.EXTRA_OPEN_UPDATE,
+            UpdateConstants.EXTRA_OPEN_UPDATE,
             false
         ) == true
         val basaltArgb = Color(0xFF121110).toArgb()
@@ -329,7 +330,7 @@ class MainActivity : ComponentActivity() {
                                 container.radarPreferences.setUpdateNotificationsEnabled(enabled)
                             }
                             if (enabled) {
-                                UpdateNotificationWorker.schedule(this@MainActivity)
+                                UpdateNotificationScheduler.schedule(this@MainActivity)
                                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
                                     ContextCompat.checkSelfPermission(
                                         this@MainActivity,
@@ -339,7 +340,7 @@ class MainActivity : ComponentActivity() {
                                     notificationLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
                                 }
                             } else {
-                                UpdateNotificationWorker.cancel(this@MainActivity)
+                                UpdateNotificationScheduler.cancel(this@MainActivity)
                             }
                         },
                         onCheckForUpdate = ::checkForUpdateManually,
@@ -355,6 +356,11 @@ class MainActivity : ComponentActivity() {
                         downloadProgress = downloadProgress,
                         needsInstallPermission = !canInstallUnknownApps,
                         onInstallClick = {
+                            if (BuildConfig.IS_PLAY_DISTRIBUTION) {
+                                availableUpdate = null
+                                container.appUpdateManager.startPlayUpdate(this@MainActivity)
+                                return@UpdateAvailableSheet
+                            }
                             if (!container.appUpdateManager.canRequestPackageInstalls()) {
                                 container.appUpdateManager.openInstallUnknownAppsSettings(this@MainActivity)
                                 return@UpdateAvailableSheet

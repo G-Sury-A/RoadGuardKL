@@ -15,12 +15,26 @@ android {
         applicationId = "com.kerala.roadguard"
         minSdk = 26
         targetSdk = 36
-        versionCode = 3
-        versionName = "1.0.2"
-
-        buildConfigField("String", "GITHUB_REPO", "\"G-Sury-A/RoadGuardKL\"")
+        versionCode = 4
+        versionName = "1.0.3"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    flavorDimensions += "distribution"
+    productFlavors {
+        create("direct") {
+            dimension = "distribution"
+            buildConfigField("String", "GITHUB_REPO", "\"G-Sury-A/RoadGuardKL\"")
+            buildConfigField("boolean", "SUPPORTS_OTA_NOTIFICATIONS", "true")
+            buildConfigField("boolean", "IS_PLAY_DISTRIBUTION", "false")
+        }
+        create("play") {
+            dimension = "distribution"
+            buildConfigField("String", "GITHUB_REPO", "\"\"")
+            buildConfigField("boolean", "SUPPORTS_OTA_NOTIFICATIONS", "false")
+            buildConfigField("boolean", "IS_PLAY_DISTRIBUTION", "true")
+        }
     }
 
     val signingStoreFile = System.getenv("SIGNING_STORE_FILE")
@@ -46,7 +60,8 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            isMinifyEnabled = true
+            isShrinkResources = true
             if (hasReleaseSigning) {
                 signingConfig = signingConfigs.getByName("release")
             }
@@ -106,13 +121,16 @@ dependencies {
 
     implementation(libs.androidx.car.app)
     implementation(libs.androidx.car.app.projected)
-    implementation(libs.androidx.work.runtime.ktx)
 
     implementation(libs.play.services.location)
 
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.kotlinx.coroutines.play.services)
+
+    // Distribution-specific update stacks (Play Store forbids REQUEST_INSTALL_PACKAGES).
+    "directImplementation"(libs.androidx.work.runtime.ktx)
+    "playImplementation"(libs.play.app.update.ktx)
 
     testImplementation(libs.junit)
     testImplementation(libs.kotlinx.coroutines.test)

@@ -4,21 +4,6 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 
-data class AppUpdateInfo(
-    val versionName: String,
-    val tagName: String,
-    val releaseNotes: String,
-    val apkDownloadUrl: String,
-    val apkFileName: String,
-    val apkSizeBytes: Long
-)
-
-sealed interface UpdateCheckResult {
-    data object UpToDate : UpdateCheckResult
-    data class UpdateAvailable(val info: AppUpdateInfo) : UpdateCheckResult
-    data class Error(val message: String) : UpdateCheckResult
-}
-
 @Serializable
 internal data class GitHubReleaseDto(
     @SerialName("tag_name") val tagName: String = "",
