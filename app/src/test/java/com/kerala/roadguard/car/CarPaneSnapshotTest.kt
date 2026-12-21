@@ -20,7 +20,7 @@ class CarPaneSnapshotTest {
     )
 
     @Test
-    fun standbySnapshot_formatsAllFourRowsAndActions() {
+    fun standbySnapshot_formatsThreeCompactRowsAndActions() {
         val snap = CarPaneSnapshot.from(
             radarState = RadarUiState(isArmed = false, isMuted = false, currentSpeedKmh = 0f),
             totalSavedInr = 0,
@@ -29,15 +29,14 @@ class CarPaneSnapshotTest {
         )
 
         assertEquals("Standby · 0 km/h", snap.statusRowText)
-        assertEquals("₹ 0 — 0 cameras skipped", snap.totalSavedRowText)
-        assertEquals("0 skipped today", snap.todayRowText)
         assertEquals("Clear ahead", snap.nearestRowText)
+        assertEquals("₹ 0 · 0 skipped (0 today)", snap.totalSavedRowText)
         assertEquals("Arm", snap.primaryActionTitle)
         assertEquals("Mute Voice", snap.secondaryActionTitle)
     }
 
     @Test
-    fun armedSnapshot_showsNearestCameraAndSingularPluralFormatting() {
+    fun armedSnapshot_showsNearestCameraAndCombinedSavings() {
         val snap = CarPaneSnapshot.from(
             radarState = RadarUiState(
                 isArmed = true,
@@ -52,9 +51,8 @@ class CarPaneSnapshotTest {
         )
 
         assertEquals("Armed (muted) · 62 km/h", snap.statusRowText)
-        assertEquals("₹ 1,000 — 1 camera skipped", snap.totalSavedRowText)
-        assertEquals("1 skipped today", snap.todayRowText)
         assertEquals("Vyttila Jn · 385 m", snap.nearestRowText)
+        assertEquals("₹ 1,000 · 1 skipped (1 today)", snap.totalSavedRowText)
         assertEquals("Standby", snap.primaryActionTitle)
         assertEquals("Unmute Voice", snap.secondaryActionTitle)
     }

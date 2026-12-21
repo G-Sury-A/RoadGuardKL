@@ -127,20 +127,14 @@ class RadarCarScreen(
             )
             .addRow(
                 Row.Builder()
-                    .setTitle(snap.totalSavedRowTitle)
-                    .addText(snap.totalSavedRowText)
-                    .build()
-            )
-            .addRow(
-                Row.Builder()
-                    .setTitle(snap.todayRowTitle)
-                    .addText(snap.todayRowText)
-                    .build()
-            )
-            .addRow(
-                Row.Builder()
                     .setTitle(snap.nearestRowTitle)
                     .addText(snap.nearestRowText)
+                    .build()
+            )
+            .addRow(
+                Row.Builder()
+                    .setTitle(snap.totalSavedRowTitle)
+                    .addText(snap.totalSavedRowText)
                     .build()
             )
             .addAction(armToggleAction)
