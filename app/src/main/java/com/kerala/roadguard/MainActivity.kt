@@ -33,6 +33,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.kerala.roadguard.data.local.CameraEntity
 import com.kerala.roadguard.data.local.PassLogEntity
 import com.kerala.roadguard.data.preferences.RadarSettings
 import com.kerala.roadguard.service.RadarForegroundService
@@ -93,6 +94,7 @@ class MainActivity : ComponentActivity() {
                 )
 
                 var cameraCount by remember { mutableIntStateOf(0) }
+                var mapCameras by remember { mutableStateOf<List<CameraEntity>>(emptyList()) }
                 var initialSkipped by remember { mutableIntStateOf(0) }
                 var initialSaved by remember { mutableIntStateOf(0) }
                 var introDataReady by remember { mutableStateOf(false) }
@@ -133,6 +135,12 @@ class MainActivity : ComponentActivity() {
                     container.radarRepository.seedIfNeeded()
                     val (skippedSnap, savedSnap) = container.radarRepository.getInitialTotals()
                     cameraCount = container.radarRepository.getCameraCount()
+                    mapCameras = container.radarRepository.getActiveCamerasInBox(
+                        minLat = 8.0,
+                        maxLat = 13.0,
+                        minLon = 74.5,
+                        maxLon = 77.6
+                    )
                     initialSkipped = skippedSnap
                     initialSaved = savedSnap
                     introDataReady = true
@@ -266,6 +274,7 @@ class MainActivity : ComponentActivity() {
                             recentPasses = recentPasses,
                             radarState = radarState,
                             cameraDatasetCount = cameraCount,
+                            mapCameras = mapCameras,
                             hasFineLocation = hasFineLocation,
                             hasBackgroundLocation = hasBackgroundLocation
                         ),
@@ -411,6 +420,13 @@ class MainActivity : ComponentActivity() {
                             selectedPass = null
                             scope.launch {
                                 container.radarRepository.markCameraInactive(pass.cameraId)
+                                mapCameras = container.radarRepository.getActiveCamerasInBox(
+                                    minLat = 8.0,
+                                    maxLat = 13.0,
+                                    minLon = 74.5,
+                                    maxLon = 77.6
+                                )
+                                cameraCount = mapCameras.size
                                 snackbarHostState.showSnackbar("Marked ${pass.cameraName} inactive.")
                             }
                         },

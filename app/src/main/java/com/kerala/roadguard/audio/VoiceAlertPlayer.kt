@@ -54,8 +54,6 @@ class VoiceAlertPlayer(context: Context) {
     // Exact mapping to every existing real ElevenLabs MP3 clip in app/src/main/res/raw/
     val alertPoolResIds: List<Int> = listOf(
         R.raw.camera_ahead,
-        R.raw.camera_ahead_2,
-        R.raw.camera_ahead_3,
         R.raw.camera_ahead_4,
         R.raw.camera_ahead_5,
         R.raw.camera_ahead_6

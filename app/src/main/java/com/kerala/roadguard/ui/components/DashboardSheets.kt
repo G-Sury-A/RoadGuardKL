@@ -1,19 +1,35 @@
 package com.kerala.roadguard.ui.components
 
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.animation.core.spring
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalHapticFeedback
+import com.kerala.roadguard.ui.motion.AudioWaveformIndicator
+import com.kerala.roadguard.ui.motion.pressScaleClickable
+import kotlinx.coroutines.delay
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -133,14 +149,30 @@ fun SettingsBottomSheet(
 
             Spacer(modifier = Modifier.height(22.dp))
 
-            // Preview Voice Alert Card
+            // Preview Voice Alert Card with live animated 5-bar waveform
+            var isPreviewPlaying by remember { mutableStateOf(false) }
+            LaunchedEffect(isPreviewPlaying) {
+                if (isPreviewPlaying) {
+                    delay(2200)
+                    isPreviewPlaying = false
+                }
+            }
+            val haptics = LocalHapticFeedback.current
+
             Surface(
                 shape = RoundedCornerShape(16.dp),
                 color = RoadGuardColors.RecessedWell,
-                border = BorderStroke(1.dp, RoadGuardColors.Hairline),
+                border = BorderStroke(
+                    1.dp,
+                    if (isPreviewPlaying) RoadGuardColors.Terracotta.copy(alpha = 0.45f) else RoadGuardColors.Hairline
+                ),
                 modifier = Modifier
                     .fillMaxWidth()
-                    .clickable(onClick = onPreviewVoice)
+                    .pressScaleClickable(pressedScale = 0.98f) {
+                        haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                        isPreviewPlaying = true
+                        onPreviewVoice()
+                    }
             ) {
                 Row(
                     modifier = Modifier.padding(horizontal = 16.dp, vertical = 14.dp),
@@ -163,7 +195,7 @@ fun SettingsBottomSheet(
                     Spacer(modifier = Modifier.width(12.dp))
                     Column(modifier = Modifier.weight(1f)) {
                         Text(
-                            text = "Preview Voice Alert",
+                            text = if (isPreviewPlaying) "Playing Voice Clip…" else "Preview Voice Alert",
                             style = MaterialTheme.typography.titleMedium,
                             color = RoadGuardColors.Alabaster
                         )
@@ -173,11 +205,8 @@ fun SettingsBottomSheet(
                             color = RoadGuardColors.Stone
                         )
                     }
-                    Icon(
-                        imageVector = Icons.Rounded.ChevronRight,
-                        contentDescription = null,
-                        tint = RoadGuardColors.StoneMuted
-                    )
+                    Spacer(modifier = Modifier.width(10.dp))
+                    AudioWaveformIndicator(isPlaying = isPreviewPlaying)
                 }
             }
 
@@ -377,43 +406,70 @@ private fun RadiusSegmentedControl(
     selectedMode: AlertRadiusMode,
     onSelect: (AlertRadiusMode) -> Unit
 ) {
+    val haptics = LocalHapticFeedback.current
+    val entries = AlertRadiusMode.entries
+    val selectedIndex = entries.indexOf(selectedMode).coerceAtLeast(0)
+
     Surface(
         shape = RoundedCornerShape(14.dp),
         color = RoadGuardColors.RecessedWell,
         border = BorderStroke(1.dp, RoadGuardColors.Hairline),
-        modifier = Modifier.fillMaxWidth()
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(44.dp)
     ) {
-        Row(
+        BoxWithConstraints(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(4.dp),
-            horizontalArrangement = Arrangement.spacedBy(4.dp)
+                .padding(4.dp)
         ) {
-            AlertRadiusMode.entries.forEach { mode ->
-                val isSelected = mode == selectedMode
-                Surface(
-                    shape = RoundedCornerShape(10.dp),
-                    color = if (isSelected) RoadGuardColors.SmokedElevated else Color.Transparent,
-                    border = if (isSelected) {
-                        BorderStroke(1.25.dp, RoadGuardColors.SelectionStroke)
-                    } else {
-                        null
-                    },
-                    modifier = Modifier
-                        .weight(1f)
-                        .clip(RoundedCornerShape(10.dp))
-                        .clickable { onSelect(mode) }
-                ) {
-                    Text(
-                        text = mode.label,
-                        style = MaterialTheme.typography.bodySmall.copy(
-                            fontWeight = if (isSelected) FontWeight.Medium else FontWeight.Normal,
-                            fontFeatureSettings = "tnum"
-                        ),
-                        color = if (isSelected) RoadGuardColors.Alabaster else RoadGuardColors.Stone,
-                        textAlign = TextAlign.Center,
-                        modifier = Modifier.padding(vertical = 10.dp)
-                    )
+            val pillWidth = maxWidth / entries.size
+            val indicatorOffsetX by animateDpAsState(
+                targetValue = pillWidth * selectedIndex,
+                animationSpec = spring(
+                    dampingRatio = 0.72f,
+                    stiffness = Spring.StiffnessMedium
+                ),
+                label = "segment_pill_x"
+            )
+
+            // Sliding spring-driven active pill indicator
+            Surface(
+                shape = RoundedCornerShape(10.dp),
+                color = RoadGuardColors.SmokedElevated,
+                border = BorderStroke(1.dp, RoadGuardColors.SelectionStroke.copy(alpha = 0.85f)),
+                modifier = Modifier
+                    .offset(x = indicatorOffsetX)
+                    .width(pillWidth)
+                    .fillMaxHeight()
+            ) {}
+
+            Row(modifier = Modifier.fillMaxWidth()) {
+                entries.forEach { mode ->
+                    val isSelected = mode == selectedMode
+                    Box(
+                        contentAlignment = Alignment.Center,
+                        modifier = Modifier
+                            .weight(1f)
+                            .fillMaxHeight()
+                            .clip(RoundedCornerShape(10.dp))
+                            .clickable {
+                                if (!isSelected) {
+                                    haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                    onSelect(mode)
+                                }
+                            }
+                    ) {
+                        Text(
+                            text = mode.label,
+                            style = MaterialTheme.typography.bodySmall.copy(
+                                fontWeight = if (isSelected) FontWeight.SemiBold else FontWeight.Normal,
+                                fontFeatureSettings = "tnum"
+                            ),
+                            color = if (isSelected) RoadGuardColors.Alabaster else RoadGuardColors.Stone,
+                            textAlign = TextAlign.Center
+                        )
+                    }
                 }
             }
         }

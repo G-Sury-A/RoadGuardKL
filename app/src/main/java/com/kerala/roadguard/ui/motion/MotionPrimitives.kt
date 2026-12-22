@@ -4,8 +4,12 @@ import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.Easing
 import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
@@ -20,6 +24,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -33,6 +38,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.composed
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.platform.LocalInspectionMode
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
@@ -95,9 +101,14 @@ fun StaggeredEntrance(
     modifier: Modifier = Modifier,
     content: @Composable () -> Unit
 ) {
-    val progress = remember { Animatable(0f) }
+    val isPreview = LocalInspectionMode.current
+    val progress = remember { Animatable(if (isPreview) 1f else 0f) }
 
-    LaunchedEffect(visible) {
+    LaunchedEffect(visible, isPreview) {
+        if (isPreview) {
+            progress.snapTo(1f)
+            return@LaunchedEffect
+        }
         if (visible) {
             delay(delayMillis.toLong())
             progress.animateTo(
@@ -161,11 +172,16 @@ fun RollingHeroCurrencyText(
     modifier: Modifier = Modifier,
     onCountComplete: () -> Unit = {}
 ) {
-    val animValue = remember { Animatable(0f) }
+    val isPreview = LocalInspectionMode.current
+    val animValue = remember { Animatable(if (isPreview) targetInr.toFloat() else 0f) }
     val popScale = remember { Animatable(1f) }
-    var lastSettled by remember { mutableIntStateOf(0) }
+    var lastSettled by remember { mutableIntStateOf(if (isPreview) targetInr else 0) }
 
-    LaunchedEffect(revealActive, targetInr) {
+    LaunchedEffect(revealActive, targetInr, isPreview) {
+        if (isPreview) {
+            animValue.snapTo(targetInr.toFloat())
+            return@LaunchedEffect
+        }
         if (!revealActive) {
             animValue.snapTo(0f)
             return@LaunchedEffect
@@ -235,8 +251,13 @@ fun rememberRollingInt(
     durationMillis: Int = 900,
     delayMillis: Int = 0
 ): Int {
-    val anim = remember { Animatable(0f) }
-    LaunchedEffect(active, target) {
+    val isPreview = LocalInspectionMode.current
+    val anim = remember { Animatable(if (isPreview) target.toFloat() else 0f) }
+    LaunchedEffect(active, target, isPreview) {
+        if (isPreview) {
+            anim.snapTo(target.toFloat())
+            return@LaunchedEffect
+        }
         if (!active) {
             anim.snapTo(0f)
             return@LaunchedEffect
@@ -251,18 +272,21 @@ fun rememberRollingInt(
 }
 
 /**
- * Restrained 2.5dp hairline progress bar tracking progress toward the next ₹5,000 milestone.
+ * Precision 20-segment tick-matrix milestone gauge inspired by Teenage Engineering &
+ * Nothing OS hardware meters — tracks progress toward the next ₹5,000 milestone.
  */
 @Composable
 fun SavingsMilestoneBar(
     totalSavedInr: Int,
     revealActive: Boolean,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    segmentCount: Int = 20
 ) {
+    val isPreview = LocalInspectionMode.current
     val milestone = remember(totalSavedInr) { MilestoneCalculator.compute(totalSavedInr) }
     val animatedFill by animateFloatAsState(
-        targetValue = if (revealActive) milestone.progress else 0f,
-        animationSpec = tween(durationMillis = 1050, delayMillis = 260, easing = RoadGuardMotion.ExpoOut),
+        targetValue = if (revealActive || isPreview) milestone.progress else 0f,
+        animationSpec = tween(durationMillis = 1050, delayMillis = 240, easing = RoadGuardMotion.ExpoOut),
         label = "milestone_fill"
     )
 
@@ -275,7 +299,7 @@ fun SavingsMilestoneBar(
                 text = "NEXT MILESTONE",
                 style = MaterialTheme.typography.labelSmall.copy(
                     fontSize = 9.sp,
-                    letterSpacing = 1.0.sp
+                    letterSpacing = 1.4.sp
                 ),
                 color = RoadGuardColors.StoneMuted
             )
@@ -283,31 +307,85 @@ fun SavingsMilestoneBar(
                 text = if (milestone.currentInr == 0) {
                     "₹ ${DashboardFormatter.formatInrNumber(milestone.nextTargetInr)}"
                 } else {
-                    "₹ ${DashboardFormatter.formatInrNumber(milestone.remainingInr)} to ₹ ${
+                    "₹ ${DashboardFormatter.formatInrNumber(milestone.remainingInr)} TO ₹ ${
                         DashboardFormatter.formatInrNumber(milestone.nextTargetInr)
                     }"
                 },
-                style = MaterialTheme.typography.bodySmall.copy(
-                    fontSize = 10.sp,
+                style = MaterialTheme.typography.labelSmall.copy(
+                    fontSize = 9.sp,
+                    letterSpacing = 0.8.sp,
                     fontFeatureSettings = "tnum"
                 ),
                 color = RoadGuardColors.Stone
             )
         }
-        Spacer(modifier = Modifier.height(6.dp))
-        Box(
+        Spacer(modifier = Modifier.height(8.dp))
+        Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .height(3.dp)
-                .clip(RoundedCornerShape(2.dp))
-                .background(RoadGuardColors.RecessedWell)
+                .height(8.dp),
+            horizontalArrangement = Arrangement.spacedBy(3.dp)
         ) {
+            for (i in 0 until segmentCount) {
+                val threshold = (i + 1).toFloat() / segmentCount.toFloat()
+                val prevThreshold = i.toFloat() / segmentCount.toFloat()
+                val segFill = ((animatedFill - prevThreshold) / (threshold - prevThreshold))
+                    .coerceIn(0f, 1f)
+                Box(
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxHeight()
+                        .clip(RoundedCornerShape(1.5.dp))
+                        .background(
+                            if (segFill > 0.05f) {
+                                RoadGuardColors.Terracotta.copy(alpha = 0.35f + 0.65f * segFill)
+                            } else {
+                                RoadGuardColors.HairlineStrong
+                            }
+                        )
+                )
+            }
+        }
+    }
+}
+
+/**
+ * Compact 5-bar animated audio equalizer used when previewing ElevenLabs voice alerts.
+ */
+@Composable
+fun AudioWaveformIndicator(
+    isPlaying: Boolean,
+    modifier: Modifier = Modifier
+) {
+    val heights = listOf(0.45f, 0.92f, 0.68f, 1.0f, 0.52f)
+    val transition = rememberInfiniteTransition(label = "voice_wave")
+    Row(
+        modifier = modifier.height(16.dp),
+        horizontalArrangement = Arrangement.spacedBy(2.5.dp),
+        verticalAlignment = androidx.compose.ui.Alignment.CenterVertically
+    ) {
+        heights.forEachIndexed { index, peak ->
+            val phase by transition.animateFloat(
+                initialValue = 0.25f,
+                targetValue = peak,
+                animationSpec = infiniteRepeatable(
+                    animation = tween(
+                        durationMillis = 360 + index * 70,
+                        easing = FastOutSlowInEasing
+                    ),
+                    repeatMode = RepeatMode.Reverse
+                ),
+                label = "wave_bar_$index"
+            )
+            val fraction = if (isPlaying) phase else 0.25f + (peak * 0.22f)
             Box(
                 modifier = Modifier
-                    .fillMaxWidth(animatedFill.coerceIn(0f, 1f))
-                    .fillMaxHeight()
+                    .width(2.5.dp)
+                    .fillMaxHeight(fraction.coerceIn(0.2f, 1f))
                     .clip(RoundedCornerShape(2.dp))
-                    .background(RoadGuardColors.Terracotta)
+                    .background(
+                        if (isPlaying) RoadGuardColors.Terracotta else RoadGuardColors.Terracotta.copy(alpha = 0.6f)
+                    )
             )
         }
     }
